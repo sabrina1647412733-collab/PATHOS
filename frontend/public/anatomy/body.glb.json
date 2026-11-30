@@ -1,0 +1,127 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "babylon.js glTF exporter for Autodesk MAYA 2022.2 v20211115.1"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "VH_M_skin",
+      "extras": {
+        "currentUVSet": "map1",
+        "anatomical_structure_of": "#VHMSkinV1.1",
+        "source_spatial_entity": "#VHMaleOrgans",
+        "label": "skin of body",
+        "ontologyid": "UBERON:0002097",
+        "representation_of": "http://purl.obolibrary.org/obo/UBERON_0002097",
+        "glb_file_of_single_organs": "VH_M_Skin&lf;"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "COLOR_0": 3
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ],
+      "name": "VH_M_skin"
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 555942,
+      "type": "SCALAR",
+      "name": "accessorIndices"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 92659,
+      "max": [
+        0.5229527,
+        0.9148939,
+        0.15563032
+      ],
+      "min": [
+        -0.5236384,
+        -0.91462487,
+        -0.160593376
+      ],
+      "type": "VEC3",
+      "name": "accessorPositions"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 1111908,
+      "componentType": 5126,
+      "count": 92659,
+      "type": "VEC3",
+      "name": "accessorNormals"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 92659,
+      "type": "VEC4",
+      "name": "accessorColors"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 2223768,
+      "name": "bufferViewScalar"
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2223768,
+      "byteLength": 2223816,
+      "byteStride": 12,
+      "name": "bufferViewFloatVec3"
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4447584,
+      "byteLength": 1482544,
+      "byteStride": 16,
+      "name": "bufferViewFloatVec4"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 5930128
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0352,
+          0.1333,
+          0.6666,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "name": "pasted__Skin_Mat"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "/": {
+    "status": 200,
+    "decoded_bytes": 399,
+    "content_type": "text/html; charset=utf-8",
+    "content_encoding": null
+  },
+  "/diseases": {
+    "status": 200,
+    "decoded_bytes": 399,
+    "content_type": "text/html; charset=utf-8",
+    "content_encoding": null
+  },
+  "/human": {
+    "status": 200,
+    "decoded_bytes": 399,
+    "content_type": "text/html; charset=utf-8",
+    "content_encoding": null
+  },
+  "/micro": {
+    "status": 200,
+    "decoded_bytes": 399,
+    "content_type": "text/html; charset=utf-8",
+    "content_encoding": null
+  },
+  "/studio": {
+    "status": 200,
+    "decoded_bytes": 399,
+    "content_type": "text/html; charset=utf-8",
+    "content_encoding": null
+  },
+  "/archive": {
+    "status": 200,
+    "decoded_bytes": 399,
+    "content_type": "text/html; charset=utf-8",
+    "content_encoding": null
+  },
+  "/api/health/database": {
+    "status": 200,
+    "decoded_bytes": 321,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/library": {
+    "status": 200,
+    "decoded_bytes": 8355,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/human-pathway?disease=COVID-19": {
+    "status": 200,
+    "decoded_bytes": 3851,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/availability": {
+    "status": 200,
+    "decoded_bytes": 8293,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/country/CN?day=2023-01-01": {
+    "status": 200,
+    "decoded_bytes": 122198,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/china-provinces?day=2023-01-01": {
+    "status": 200,
+    "decoded_bytes": 14773,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/countries.geojson": {
+    "status": 200,
+    "decoded_bytes": 306635,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/china-provinces.geojson": {
+    "status": 200,
+    "decoded_bytes": 184068,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/source-status": {
+    "status": 200,
+    "decoded_bytes": 2147,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/api/atlas/official-events?day=2022-12-01": {
+    "status": 200,
+    "decoded_bytes": 11200,
+    "content_type": "application/json",
+    "content_encoding": null
+  },
+  "/human-mitosis.png": {
+    "status": 200,
+    "decoded_bytes": 105180,
+    "content_type": "image/png",
+    "content_encoding": null
+  },
+  "/anatomy/body.glb": {
+    "status": 200,
+    "decoded_bytes": 5931700,
+    "content_type": "model/gltf-binary",
+    "content_encoding": "gzip"
+  },
+  "/anatomy/lungs.glb": {
+    "status": 200,
+    "decoded_bytes": 6355840,
+    "content_type": "model/gltf-binary",
+    "content_encoding": "gzip"
+  },
+  "/anatomy/alveolus.svg": {
+    "status": 200,
+    "decoded_bytes": 574835,
+    "content_type": "image/svg+xml",
+    "content_encoding": null
+  },
+  "/maplibre-gl-worker.mjs?v=6.16.0": {
+    "status": 200,
+    "decoded_bytes": 519372,
+    "content_type": "application/javascript",
+    "content_encoding": null
+  },
+  "/pathogens/23354.jpg": {
+    "status": 200,
+    "decoded_bytes": 99210,
+    "content_type": "image/jpeg",
+    "content_encoding": null
+  },
+  "/pathogens/10073.jpg": {
+    "status": 200,
+    "decoded_bytes": 46604,
+    "content_type": "image/jpeg",
+    "content_encoding": null
+  },
+  "/pathogens/12493.jpg": {
+    "status": 200,
+    "decoded_bytes": 104091,
+    "content_type": "image/jpeg",
+    "content_encoding": null
+  },
+  "/pathogens/23186.jpg": {
+    "status": 200,
+    "decoded_bytes": 77002,
+    "content_type": "image/jpeg",
+    "content_encoding": null
+  },
+  "/pathogens/10707.jpg": {
+    "status": 200,
+    "decoded_bytes": 150984,
+    "content_type": "image/jpeg",
+    "content_encoding": null
+  },
+  "/api/research/archive?kind=microscopy": {
+    "status": 200,
+    "records": 11
+  },
+  "/api/micro/history": {
+    "status": 200,
+    "records": 11
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "source": "Human Biology, Pressbooks / TRU (open educational resource) and Blausen Medical gallery images",
+  "license_note": "Teaching/non-commercial use; keep source attribution. Individual Blausen images are CC BY 3.0; Pressbooks Human Biology content is CC BY 4.0 unless otherwise noted.",
+  "images": {
+    "brain": {
+      "file": "frontend/public/organs/brain.png",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/BrainLobes-350x210.png",
+      "credit": "BrainLobes / Pressbooks Human Biology"
+    },
+    "lungs": {
+      "file": "frontend/public/organs/lungs.jpg",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/Gross_Anatomy_of_the_Lungs-350x241.jpg",
+      "credit": "Gross Anatomy of the Lungs / Pressbooks Human Biology"
+    },
+    "heart": {
+      "file": "frontend/public/organs/heart.png",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/Blausen_0470_HeartWall-350x350.png",
+      "credit": "Blausen Heart Wall / CC BY"
+    },
+    "liver": {
+      "file": "frontend/public/organs/liver.png",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/Blausen_0428_Gallbladder-Liver-Pancreas_Location-1-350x700.png",
+      "credit": "Blausen Liver / CC BY"
+    },
+    "kidneys": {
+      "file": "frontend/public/organs/kidney.png",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/Blausen_0592_KidneyAnatomy_01-350x263.png",
+      "credit": "Blausen Kidney Anatomy / CC BY"
+    },
+    "intestine": {
+      "file": "frontend/public/organs/intestine.png",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/1000px-Intestinal_villus_simplified.svg_-350x445.png",
+      "credit": "Intestinal villus / Pressbooks Human Biology"
+    },
+    "lymph": {
+      "file": "frontend/public/organs/lymph.png",
+      "source_url": "https://humanbiology.pressbooks.tru.ca/wp-content/uploads/sites/6/2019/06/1000px-Lymph_node_regions.svg_-350x500.png",
+      "credit": "Lymph node regions / Pressbooks Human Biology"
+    }
+  }
+}

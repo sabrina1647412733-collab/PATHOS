@@ -1,0 +1,11 @@
+{
+  "name": "WHO COVID-19 weekly statistical release",
+  "source_url": "https://srhdpeuwpubsa.blob.core.windows.net/whdh/COVID/WHO-COVID-19-global-data.csv",
+  "method_and_terms": "https://data.who.int/dashboards/covid19/data",
+  "sha256": "acb489f2990b31700fdbb4fb0527f2a84d9a82678be8221773b5af0dee8429bd",
+  "size_bytes": 3953945,
+  "retrieved_on": "2026-11-04",
+  "coverage_end": "2026-10-18",
+  "frequency": "weekly reported, not symptom onset",
+  "license": "CC BY 4.0 with WHO additional terms"
+}

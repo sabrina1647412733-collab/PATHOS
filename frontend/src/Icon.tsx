@@ -1,0 +1,23 @@
+import type {ReactNode} from 'react';
+export function Icon({name,size=22}:{name:string;size?:number}){const paths:Record<string,ReactNode>={
+ globe:<><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6.5c4 3 10 3 14 0M5 17.5c4-3 10-3 14 0"/></>,
+ book:<><path d="M12 5v16M12 5C8 2 4 3 2 4v15c4-2 7-1 10 2 3-3 6-4 10-2V4c-3-1-6-2-10 1Z"/></>,
+ human:<><circle cx="12" cy="4" r="2"/><path d="M7 10c0-3 10-3 10 0v6M9 9v12M15 9v12M9 15h6"/></>,
+ micro:<><path d="m12 3 5 5-4 4-5-5 4-4ZM11 11l-4 4M16 10c6 7 0 11-6 9M5 21h15M5 17h7"/></>,
+ chart:<><path d="M4 3v17h17M7 15l4-6 4 3 5-7"/></>,
+ archive:<><path d="M3 7h18v14H3zM2 3h20v4H2zM9 11h6"/></>,
+ search:<><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></>,
+ close:<path d="m6 6 12 12M6 18 18 6"/>,
+ plus:<path d="M12 5v14M5 12h14"/>,minus:<path d="M5 12h14"/>,
+ reset:<><path d="M4 10a8 8 0 1 1 1 8M4 4v6h6"/></>,
+ play:<path d="m8 5 11 7-11 7Z"/>,pause:<path d="M9 5v14M15 5v14"/>,
+ arrow:<path d="M4 12h16m-6-6 6 6-6 6"/>,
+ connection:<><path d="m9 15 6-6M8 12l-2 2a4 4 0 0 0 6 6l2-2M10 6l2-2a4 4 0 0 1 6 6l-2 2"/></>,
+ info:<><circle cx="12" cy="12" r="9"/><path d="M12 10v7M12 6v1"/></>,
+ layers:<path d="m3 8 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 18l9 5 9-5"/>,
+ crop:<path d="M6 2v16h16M2 6h16v16"/>,
+ menu:<path d="M4 7h16M4 12h16M4 17h16"/>,
+ user:<><circle cx="12" cy="8" r="3.2"/><path d="M5 20c.8-3.6 3.3-5.4 7-5.4s6.2 1.8 7 5.4"/></>,
+ expand:<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/>,
+ logout:<><path d="M9 5H5v14h4M14 8l4 4-4 4M8 12h10"/></>,
+ };return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]||paths.info}</svg>}

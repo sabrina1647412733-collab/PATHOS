@@ -1,0 +1,12 @@
+{
+  "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
+  "description_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+  "source": "Natural Earth populated places",
+  "license": "Public domain",
+  "raw_sha256": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f",
+  "derived_sha256": "37426e200e71fdf6100a02cdfcd088dbd88e5ac59713781997deeb37101b843f",
+  "province_boundary_sha256": "d1dcee5a9d872d0b32c74006b5658642ac54f317425553ad718aebb0bbe12932",
+  "count": 7320,
+  "province_join": "Point in polygon; ambiguous or unmatched points excluded from provincial proxy",
+  "limitations": "Selected towns, not a complete population census or population raster. POP_MAX metro estimates have mixed reference years. Only a cartographic weighting proxy; not case locations, measured spread, or risk."
+}

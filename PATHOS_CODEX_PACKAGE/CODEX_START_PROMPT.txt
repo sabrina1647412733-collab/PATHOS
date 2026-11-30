@@ -1,0 +1,16 @@
+请在当前工作目录实际开发 PATHOS 全球传染病数字研究中心。
+
+我已提供 `PATHOS_CODEX_PACKAGE` 文件夹。请先读取：
+1. `PATHOS_CODEX_PACKAGE/PATHOS_CODEX_SPEC.md`（完整且优先的需求）
+2. `PATHOS_CODEX_PACKAGE/README_FIRST.md`（执行顺序）
+3. `PATHOS_CODEX_PACKAGE/references/01_FINAL_FULLSCREEN_GLOBE.png`（**最终首页最高优先级视觉参考**）
+4. `PATHOS_CODEX_PACKAGE/references/02_EXPANDED_RESEARCH_VIEW.png`（展开研究面板时参考）
+5. `PATHOS_CODEX_PACKAGE/references/03_INITIAL_DASHBOARD_REFERENCE.png`（仅信息架构参考）
+
+必须遵循最终 UI：去 AI 味、深色科学观测站、占据约整屏的巨大可交互 3D 地球、默认隐藏左右面板、底部精简历史时间轴。图片是视觉概念，里面的数字和疫情红点都是示意，不得当真实数据，也不能用整张图片代替可交互地图。支持真实 2D/3D 切换。
+
+先检查仓库和 Windows 11 环境，不要覆盖已有有效文件。直接开始写代码，不要只给我计划。先完成 Phase 0 + Phase 1：项目初始化、React/TypeScript 前端、FastAPI 后端、可运行 Docker 基础、全屏地球首页、导航、2D/3D 切换、沉浸/探索/详情三状态、移动端基础适配。随后按规格书继续真实数据、疾病档案、人体探索、显微分割、ML 和 SEIR 模拟。
+
+每阶段执行构建/测试，修复错误，更新 `PROGRESS.md`；数据缺失时明确提示，绝不虚构病例、科研结果、引用。若额度或环境限制导致不能继续，停在可运行检查点并说明。
+
+现在先读取文件和参考图，然后立即执行 Phase 0 和 Phase 1。最后给我启动命令、已完成事项、测试结果和下一步。

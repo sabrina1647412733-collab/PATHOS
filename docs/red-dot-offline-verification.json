@@ -1,0 +1,15 @@
+{
+  "base": "http://127.0.0.1:5180",
+  "mode": "Esri tile requests held pending; MapLibre load event cannot complete",
+  "paused_tile_requests": 16,
+  "legend": " 居民点加权示意\nWHO · 新增报告病例\n2023-01-01 · 140 个国家/地区\n真实城镇坐标 · 6690 处\n按收录城镇人口权重估计，非城市病例\n亮度随区域报告量与城镇人口权重变化\n底色表示分区报告量；空白不表示无感染\n真实报告期 · 中间动画仅作视觉过渡\n居民点来源：Natural Earth ↗",
+  "status": "WHO · 周报告　2020-01-05 — 2026-10-18　｜　未报告值保留为空",
+  "canvas_count": 1,
+  "checks": {
+    "report_date_and_counts_visible": true,
+    "no_loading_placeholder": true,
+    "map_not_stuck_on_loading": true,
+    "canvas_present": true
+  },
+  "passed": true
+}

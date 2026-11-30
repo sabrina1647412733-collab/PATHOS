@@ -1,0 +1,54 @@
+services:
+  frontend:
+    build: ./frontend
+    ports: ["127.0.0.1:8080:80"]
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+  backend:
+    build: ./backend
+    environment:
+      STORAGE_ROOT: /data
+      GEOGRAPHY_LABELS_PATH: /seed/country-labels.json
+      PATHOS_API_TOKEN: ${PATHOS_API_TOKEN:?set PATHOS_API_TOKEN}
+      DATABASE_URL: postgresql+psycopg://pathos:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db/pathos
+    command: ["sh", "-c", "alembic upgrade head && python -m app.catalog_seed && python -m app.covid /seed/WHO-COVID-19-weekly.csv && python -m app.geography && uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health/database', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 180s
+      retries: 10
+    volumes: ["pathos_files:/data", "./data:/seed:ro"]
+    depends_on:
+      db:
+        condition: service_healthy
+  synchronizer:
+    build: ./backend
+    environment:
+      STORAGE_ROOT: /data
+      GEOGRAPHY_LABELS_PATH: /seed/country-labels.json
+      DATABASE_URL: postgresql+psycopg://pathos:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@db/pathos
+    command: ["python", "-m", "app.sync_service"]
+    volumes: ["pathos_files:/data", "./data:/seed:ro"]
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+  db:
+    image: postgis/postgis:17-3.6
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pathos
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: pathos
+    volumes: ["pathos_data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pathos"]
+      interval: 5s
+      retries: 10
+volumes:
+  pathos_data:
+  pathos_files:

@@ -1,0 +1,2492 @@
+{
+  "image_id": "3c306f3e-8df7-4802-a9d8-9dbd7575dce5",
+  "job": {
+    "image_id": "3c306f3e-8df7-4802-a9d8-9dbd7575dce5",
+    "algorithm": "Otsu + morphology + optional watershed",
+    "algorithm_version": "otsu-watershed-1.0",
+    "parameters": {
+      "sigma": 1.0,
+      "min_area": 30,
+      "min_distance": 7,
+      "invert": false,
+      "watershed": true,
+      "threshold": null,
+      "roi": null
+    },
+    "status": "succeeded",
+    "started_at": "2026-11-04T23:13:10.818304+08:00",
+    "finished_at": "2026-11-04T15:13:12.375136+00:00",
+    "error": null,
+    "id": "48fb9fdf-f5d9-4147-a114-fea2079c6f5c",
+    "created_at": "2026-11-04T23:13:10.819305+08:00"
+  },
+  "result": {
+    "algorithm_version": "otsu-watershed-1.0",
+    "count": 305,
+    "mean_area_px2": 101.70491803278688,
+    "total_area_px2": 31020,
+    "threshold_used": 0.11673644185066223,
+    "objects": [
+      {
+        "label": 1,
+        "area_px2": 60,
+        "centroid_x_px": 30.5,
+        "centroid_y_px": 2.6,
+        "eccentricity": 0.712319147587016,
+        "perimeter_px": 27.656854249492383
+      },
+      {
+        "label": 2,
+        "area_px2": 127,
+        "centroid_x_px": 449.9527559055118,
+        "centroid_y_px": 4.47244094488189,
+        "eccentricity": 0.5513179855534831,
+        "perimeter_px": 40.48528137423857
+      },
+      {
+        "label": 3,
+        "area_px2": 67,
+        "centroid_x_px": 47.38805970149254,
+        "centroid_y_px": 5.268656716417911,
+        "eccentricity": 0.7888613239558401,
+        "perimeter_px": 28.72792206135785
+      },
+      {
+        "label": 4,
+        "area_px2": 101,
+        "centroid_x_px": 477.26732673267327,
+        "centroid_y_px": 7.851485148514851,
+        "eccentricity": 0.580941270060557,
+        "perimeter_px": 35.55634918610404
+      },
+      {
+        "label": 5,
+        "area_px2": 72,
+        "centroid_x_px": 80.56944444444444,
+        "centroid_y_px": 11.11111111111111,
+        "eccentricity": 0.6840495431569016,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 6,
+        "area_px2": 109,
+        "centroid_x_px": 495.8532110091743,
+        "centroid_y_px": 11.128440366972477,
+        "eccentricity": 0.4765624272612874,
+        "perimeter_px": 37.55634918610404
+      },
+      {
+        "label": 7,
+        "area_px2": 111,
+        "centroid_x_px": 439.1621621621622,
+        "centroid_y_px": 11.27027027027027,
+        "eccentricity": 0.6088113146780221,
+        "perimeter_px": 37.55634918610404
+      },
+      {
+        "label": 8,
+        "area_px2": 73,
+        "centroid_x_px": 58.45205479452055,
+        "centroid_y_px": 15.438356164383562,
+        "eccentricity": 0.6622538355745319,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 9,
+        "area_px2": 93,
+        "centroid_x_px": 475.4193548387097,
+        "centroid_y_px": 18.107526881720432,
+        "eccentricity": 0.7121436428391515,
+        "perimeter_px": 34.384776310850235
+      },
+      {
+        "label": 10,
+        "area_px2": 76,
+        "centroid_x_px": 102.5,
+        "centroid_y_px": 18.842105263157894,
+        "eccentricity": 0.5554154696727839,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 11,
+        "area_px2": 125,
+        "centroid_x_px": 177.448,
+        "centroid_y_px": 19.432,
+        "eccentricity": 0.43154007120567794,
+        "perimeter_px": 39.21320343559643
+      },
+      {
+        "label": 12,
+        "area_px2": 111,
+        "centroid_x_px": 131.24324324324326,
+        "centroid_y_px": 23.36936936936937,
+        "eccentricity": 0.6526718251763477,
+        "perimeter_px": 36.384776310850235
+      },
+      {
+        "label": 13,
+        "area_px2": 80,
+        "centroid_x_px": 153.25,
+        "centroid_y_px": 25.8375,
+        "eccentricity": 0.4637220590392003,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 14,
+        "area_px2": 102,
+        "centroid_x_px": 497.2549019607843,
+        "centroid_y_px": 26.0,
+        "eccentricity": 0.6291141125461507,
+        "perimeter_px": 36.14213562373095
+      },
+      {
+        "label": 15,
+        "area_px2": 103,
+        "centroid_x_px": 31.631067961165048,
+        "centroid_y_px": 28.92233009708738,
+        "eccentricity": 0.2512841197312826,
+        "perimeter_px": 34.970562748477136
+      },
+      {
+        "label": 16,
+        "area_px2": 125,
+        "centroid_x_px": 195.264,
+        "centroid_y_px": 29.088,
+        "eccentricity": 0.3164575779802792,
+        "perimeter_px": 39.21320343559643
+      },
+      {
+        "label": 17,
+        "area_px2": 117,
+        "centroid_x_px": 487.8205128205128,
+        "centroid_y_px": 28.692307692307693,
+        "eccentricity": 0.2724299389314772,
+        "perimeter_px": 38.72792206135785
+      },
+      {
+        "label": 18,
+        "area_px2": 81,
+        "centroid_x_px": 84.9753086419753,
+        "centroid_y_px": 32.19753086419753,
+        "eccentricity": 0.6525927514937473,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 19,
+        "area_px2": 70,
+        "centroid_x_px": 50.042857142857144,
+        "centroid_y_px": 34.05714285714286,
+        "eccentricity": 0.491806366944577,
+        "perimeter_px": 28.485281374238568
+      },
+      {
+        "label": 20,
+        "area_px2": 89,
+        "centroid_x_px": 64.40449438202248,
+        "centroid_y_px": 35.438202247191015,
+        "eccentricity": 0.7196221020448293,
+        "perimeter_px": 32.970562748477136
+      },
+      {
+        "label": 21,
+        "area_px2": 78,
+        "centroid_x_px": 456.1666666666667,
+        "centroid_y_px": 36.51282051282051,
+        "eccentricity": 0.7912702084717136,
+        "perimeter_px": 31.899494936611667
+      },
+      {
+        "label": 22,
+        "area_px2": 70,
+        "centroid_x_px": 446.0,
+        "centroid_y_px": 39.92857142857143,
+        "eccentricity": 0.24800864954234159,
+        "perimeter_px": 28.14213562373095
+      },
+      {
+        "label": 23,
+        "area_px2": 70,
+        "centroid_x_px": 200.07142857142858,
+        "centroid_y_px": 45.58571428571429,
+        "eccentricity": 0.5746419625007012,
+        "perimeter_px": 28.14213562373095
+      },
+      {
+        "label": 24,
+        "area_px2": 108,
+        "centroid_x_px": 46.0462962962963,
+        "centroid_y_px": 46.629629629629626,
+        "eccentricity": 0.4154631997813533,
+        "perimeter_px": 36.14213562373095
+      },
+      {
+        "label": 25,
+        "area_px2": 100,
+        "centroid_x_px": 107.64,
+        "centroid_y_px": 47.98,
+        "eccentricity": 0.4940086521793762,
+        "perimeter_px": 34.97056274847714
+      },
+      {
+        "label": 26,
+        "area_px2": 115,
+        "centroid_x_px": 149.57391304347826,
+        "centroid_y_px": 50.97391304347826,
+        "eccentricity": 0.5226335954386103,
+        "perimeter_px": 37.798989873223334
+      },
+      {
+        "label": 27,
+        "area_px2": 64,
+        "centroid_x_px": 455.125,
+        "centroid_y_px": 50.9375,
+        "eccentricity": 0.5484083647459075,
+        "perimeter_px": 27.31370849898476
+      },
+      {
+        "label": 28,
+        "area_px2": 128,
+        "centroid_x_px": 495.8125,
+        "centroid_y_px": 52.171875,
+        "eccentricity": 0.6167530975261274,
+        "perimeter_px": 39.55634918610404
+      },
+      {
+        "label": 29,
+        "area_px2": 115,
+        "centroid_x_px": 174.3217391304348,
+        "centroid_y_px": 53.165217391304346,
+        "eccentricity": 0.5512312554024311,
+        "perimeter_px": 37.798989873223334
+      },
+      {
+        "label": 30,
+        "area_px2": 139,
+        "centroid_x_px": 82.42446043165468,
+        "centroid_y_px": 55.280575539568346,
+        "eccentricity": 0.5676165501732765,
+        "perimeter_px": 42.04163056034261
+      },
+      {
+        "label": 31,
+        "area_px2": 77,
+        "centroid_x_px": 418.2597402597403,
+        "centroid_y_px": 58.97402597402598,
+        "eccentricity": 0.5144392098019156,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 32,
+        "area_px2": 197,
+        "centroid_x_px": 126.95939086294416,
+        "centroid_y_px": 56.868020304568525,
+        "eccentricity": 0.8694087249295842,
+        "perimeter_px": 58.04163056034261
+      },
+      {
+        "label": 33,
+        "area_px2": 65,
+        "centroid_x_px": 200.55384615384617,
+        "centroid_y_px": 63.44615384615385,
+        "eccentricity": 0.6052093308203282,
+        "perimeter_px": 27.899494936611667
+      },
+      {
+        "label": 34,
+        "area_px2": 158,
+        "centroid_x_px": 52.68987341772152,
+        "centroid_y_px": 70.9620253164557,
+        "eccentricity": 0.6194550990676093,
+        "perimeter_px": 43.798989873223334
+      },
+      {
+        "label": 35,
+        "area_px2": 71,
+        "centroid_x_px": 231.2394366197183,
+        "centroid_y_px": 70.77464788732394,
+        "eccentricity": 0.5719628603551881,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 36,
+        "area_px2": 79,
+        "centroid_x_px": 393.24050632911394,
+        "centroid_y_px": 71.27848101265823,
+        "eccentricity": 0.6731996526211818,
+        "perimeter_px": 30.97056274847714
+      },
+      {
+        "label": 37,
+        "area_px2": 123,
+        "centroid_x_px": 499.5528455284553,
+        "centroid_y_px": 72.58536585365853,
+        "eccentricity": 0.7299775128798991,
+        "perimeter_px": 39.55634918610404
+      },
+      {
+        "label": 38,
+        "area_px2": 66,
+        "centroid_x_px": 488.4848484848485,
+        "centroid_y_px": 72.87878787878788,
+        "eccentricity": 0.5351136598759444,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 39,
+        "area_px2": 93,
+        "centroid_x_px": 443.258064516129,
+        "centroid_y_px": 76.44086021505376,
+        "eccentricity": 0.6974961355775863,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 40,
+        "area_px2": 142,
+        "centroid_x_px": 167.55633802816902,
+        "centroid_y_px": 83.02112676056338,
+        "eccentricity": 0.4888120422249697,
+        "perimeter_px": 41.79898987322333
+      },
+      {
+        "label": 41,
+        "area_px2": 70,
+        "centroid_x_px": 429.27142857142854,
+        "centroid_y_px": 84.62857142857143,
+        "eccentricity": 0.7508828125047813,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 42,
+        "area_px2": 127,
+        "centroid_x_px": 74.4724409448819,
+        "centroid_y_px": 84.91338582677166,
+        "eccentricity": 0.3579513403690521,
+        "perimeter_px": 38.970562748477136
+      },
+      {
+        "label": 43,
+        "area_px2": 88,
+        "centroid_x_px": 110.9659090909091,
+        "centroid_y_px": 86.60227272727273,
+        "eccentricity": 0.5479788299068605,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 44,
+        "area_px2": 91,
+        "centroid_x_px": 128.0,
+        "centroid_y_px": 87.0,
+        "eccentricity": 0.7620053981959397,
+        "perimeter_px": 34.14213562373095
+      },
+      {
+        "label": 45,
+        "area_px2": 92,
+        "centroid_x_px": 498.5326086956522,
+        "centroid_y_px": 97.6086956521739,
+        "eccentricity": 0.5498236228172264,
+        "perimeter_px": 34.14213562373095
+      },
+      {
+        "label": 46,
+        "area_px2": 80,
+        "centroid_x_px": 481.525,
+        "centroid_y_px": 100.3375,
+        "eccentricity": 0.7571978496678431,
+        "perimeter_px": 31.31370849898476
+      },
+      {
+        "label": 47,
+        "area_px2": 76,
+        "centroid_x_px": 55.421052631578945,
+        "centroid_y_px": 104.57894736842105,
+        "eccentricity": 0.6245234891111283,
+        "perimeter_px": 29.556349186104043
+      },
+      {
+        "label": 48,
+        "area_px2": 71,
+        "centroid_x_px": 138.32394366197184,
+        "centroid_y_px": 107.66197183098592,
+        "eccentricity": 0.5645875975344243,
+        "perimeter_px": 28.72792206135785
+      },
+      {
+        "label": 49,
+        "area_px2": 78,
+        "centroid_x_px": 191.52564102564102,
+        "centroid_y_px": 108.41025641025641,
+        "eccentricity": 0.6234331629423329,
+        "perimeter_px": 30.727922061357855
+      },
+      {
+        "label": 50,
+        "area_px2": 85,
+        "centroid_x_px": 97.55294117647058,
+        "centroid_y_px": 109.51764705882353,
+        "eccentricity": 0.6186055402546532,
+        "perimeter_px": 31.31370849898476
+      },
+      {
+        "label": 51,
+        "area_px2": 87,
+        "centroid_x_px": 76.44827586206897,
+        "centroid_y_px": 111.65517241379311,
+        "eccentricity": 0.3953465690050342,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 52,
+        "area_px2": 71,
+        "centroid_x_px": 37.50704225352113,
+        "centroid_y_px": 114.49295774647888,
+        "eccentricity": 0.4340528476139618,
+        "perimeter_px": 29.556349186104043
+      },
+      {
+        "label": 53,
+        "area_px2": 122,
+        "centroid_x_px": 114.28688524590164,
+        "centroid_y_px": 114.91803278688525,
+        "eccentricity": 0.6607693527047054,
+        "perimeter_px": 38.970562748477136
+      },
+      {
+        "label": 54,
+        "area_px2": 139,
+        "centroid_x_px": 212.10791366906474,
+        "centroid_y_px": 114.43884892086331,
+        "eccentricity": 0.3780058649878776,
+        "perimeter_px": 42.384776310850235
+      },
+      {
+        "label": 55,
+        "area_px2": 76,
+        "centroid_x_px": 506.05263157894734,
+        "centroid_y_px": 116.07894736842105,
+        "eccentricity": 0.5791198201646265,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 56,
+        "area_px2": 123,
+        "centroid_x_px": 166.16260162601625,
+        "centroid_y_px": 116.91056910569105,
+        "eccentricity": 0.5345135976589586,
+        "perimeter_px": 38.970562748477136
+      },
+      {
+        "label": 57,
+        "area_px2": 222,
+        "centroid_x_px": 286.95045045045043,
+        "centroid_y_px": 120.75225225225225,
+        "eccentricity": 0.5145982769083011,
+        "perimeter_px": 56.8700576850888
+      },
+      {
+        "label": 58,
+        "area_px2": 62,
+        "centroid_x_px": 9.387096774193548,
+        "centroid_y_px": 123.5,
+        "eccentricity": 0.9344604625542512,
+        "perimeter_px": 32.692388155425114
+      },
+      {
+        "label": 59,
+        "area_px2": 88,
+        "centroid_x_px": 77.52272727272727,
+        "centroid_y_px": 126.85227272727273,
+        "eccentricity": 0.6586236336210807,
+        "perimeter_px": 32.72792206135786
+      },
+      {
+        "label": 60,
+        "area_px2": 71,
+        "centroid_x_px": 430.28169014084506,
+        "centroid_y_px": 127.46478873239437,
+        "eccentricity": 0.6516393212483326,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 61,
+        "area_px2": 91,
+        "centroid_x_px": 122.6923076923077,
+        "centroid_y_px": 133.67032967032966,
+        "eccentricity": 0.6944383172640455,
+        "perimeter_px": 34.384776310850235
+      },
+      {
+        "label": 62,
+        "area_px2": 85,
+        "centroid_x_px": 469.98823529411766,
+        "centroid_y_px": 135.74117647058824,
+        "eccentricity": 0.4910953990913002,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 63,
+        "area_px2": 73,
+        "centroid_x_px": 441.56164383561645,
+        "centroid_y_px": 140.32876712328766,
+        "eccentricity": 0.6926485217403342,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 64,
+        "area_px2": 47,
+        "centroid_x_px": 509.4255319148936,
+        "centroid_y_px": 142.87234042553192,
+        "eccentricity": 0.9145833857335405,
+        "perimeter_px": 27.071067811865476
+      },
+      {
+        "label": 65,
+        "area_px2": 71,
+        "centroid_x_px": 110.43661971830986,
+        "centroid_y_px": 148.67605633802816,
+        "eccentricity": 0.7995057946074718,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 66,
+        "area_px2": 78,
+        "centroid_x_px": 86.37179487179488,
+        "centroid_y_px": 150.62820512820514,
+        "eccentricity": 0.4659827273825494,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 67,
+        "area_px2": 307,
+        "centroid_x_px": 172.58957654723127,
+        "centroid_y_px": 147.13355048859935,
+        "eccentricity": 0.5859181846770516,
+        "perimeter_px": 73.59797974644667
+      },
+      {
+        "label": 68,
+        "area_px2": 85,
+        "centroid_x_px": 422.3058823529412,
+        "centroid_y_px": 151.42352941176472,
+        "eccentricity": 0.8103503357819277,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 69,
+        "area_px2": 73,
+        "centroid_x_px": 47.50684931506849,
+        "centroid_y_px": 154.04109589041096,
+        "eccentricity": 0.6422882715479629,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 70,
+        "area_px2": 76,
+        "centroid_x_px": 478.30263157894734,
+        "centroid_y_px": 158.43421052631578,
+        "eccentricity": 0.6633914462970911,
+        "perimeter_px": 31.556349186104043
+      },
+      {
+        "label": 71,
+        "area_px2": 77,
+        "centroid_x_px": 78.01298701298701,
+        "centroid_y_px": 167.93506493506493,
+        "eccentricity": 0.5870171315230962,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 72,
+        "area_px2": 146,
+        "centroid_x_px": 454.1232876712329,
+        "centroid_y_px": 174.73287671232876,
+        "eccentricity": 0.4954174884274316,
+        "perimeter_px": 43.21320343559643
+      },
+      {
+        "label": 73,
+        "area_px2": 122,
+        "centroid_x_px": 436.3032786885246,
+        "centroid_y_px": 180.1639344262295,
+        "eccentricity": 0.6626934719811574,
+        "perimeter_px": 40.38477631085023
+      },
+      {
+        "label": 74,
+        "area_px2": 100,
+        "centroid_x_px": 489.05,
+        "centroid_y_px": 178.85,
+        "eccentricity": 0.5210358019119994,
+        "perimeter_px": 34.72792206135786
+      },
+      {
+        "label": 75,
+        "area_px2": 123,
+        "centroid_x_px": 214.15447154471545,
+        "centroid_y_px": 194.4227642276423,
+        "eccentricity": 0.5880924200606241,
+        "perimeter_px": 38.384776310850235
+      },
+      {
+        "label": 76,
+        "area_px2": 130,
+        "centroid_x_px": 386.67692307692306,
+        "centroid_y_px": 199.63846153846154,
+        "eccentricity": 0.6315708558025227,
+        "perimeter_px": 40.97056274847714
+      },
+      {
+        "label": 77,
+        "area_px2": 93,
+        "centroid_x_px": 452.55913978494624,
+        "centroid_y_px": 201.11827956989248,
+        "eccentricity": 0.5930897767072373,
+        "perimeter_px": 33.798989873223334
+      },
+      {
+        "label": 78,
+        "area_px2": 60,
+        "centroid_x_px": 508.9166666666667,
+        "centroid_y_px": 201.33333333333334,
+        "eccentricity": 0.8752407389797949,
+        "perimeter_px": 29.071067811865476
+      },
+      {
+        "label": 79,
+        "area_px2": 55,
+        "centroid_x_px": 427.1272727272727,
+        "centroid_y_px": 202.74545454545455,
+        "eccentricity": 0.6516305144016503,
+        "perimeter_px": 25.31370849898476
+      },
+      {
+        "label": 80,
+        "area_px2": 117,
+        "centroid_x_px": 484.55555555555554,
+        "centroid_y_px": 209.52991452991452,
+        "eccentricity": 0.6389931142930958,
+        "perimeter_px": 38.970562748477136
+      },
+      {
+        "label": 81,
+        "area_px2": 69,
+        "centroid_x_px": 253.3913043478261,
+        "centroid_y_px": 214.91304347826087,
+        "eccentricity": 0.6504003452780408,
+        "perimeter_px": 28.72792206135785
+      },
+      {
+        "label": 82,
+        "area_px2": 144,
+        "centroid_x_px": 433.81944444444446,
+        "centroid_y_px": 218.70833333333334,
+        "eccentricity": 0.4747850305650209,
+        "perimeter_px": 43.21320343559643
+      },
+      {
+        "label": 83,
+        "area_px2": 69,
+        "centroid_x_px": 265.4782608695652,
+        "centroid_y_px": 220.69565217391303,
+        "eccentricity": 0.7306415377169568,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 84,
+        "area_px2": 131,
+        "centroid_x_px": 402.9541984732824,
+        "centroid_y_px": 227.01526717557252,
+        "eccentricity": 0.39347397912665233,
+        "perimeter_px": 39.798989873223334
+      },
+      {
+        "label": 85,
+        "area_px2": 90,
+        "centroid_x_px": 467.52222222222224,
+        "centroid_y_px": 228.82222222222222,
+        "eccentricity": 0.3906698860344675,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 86,
+        "area_px2": 116,
+        "centroid_x_px": 264.3534482758621,
+        "centroid_y_px": 238.25862068965517,
+        "eccentricity": 0.7598512338600636,
+        "perimeter_px": 39.21320343559643
+      },
+      {
+        "label": 87,
+        "area_px2": 149,
+        "centroid_x_px": 447.69127516778525,
+        "centroid_y_px": 241.0,
+        "eccentricity": 0.6312124412958092,
+        "perimeter_px": 44.04163056034261
+      },
+      {
+        "label": 88,
+        "area_px2": 123,
+        "centroid_x_px": 499.479674796748,
+        "centroid_y_px": 247.1951219512195,
+        "eccentricity": 0.4609428614901823,
+        "perimeter_px": 38.384776310850235
+      },
+      {
+        "label": 89,
+        "area_px2": 90,
+        "centroid_x_px": 233.45555555555555,
+        "centroid_y_px": 249.88888888888889,
+        "eccentricity": 0.7428334113633341,
+        "perimeter_px": 34.14213562373095
+      },
+      {
+        "label": 90,
+        "area_px2": 69,
+        "centroid_x_px": 286.3333333333333,
+        "centroid_y_px": 251.7536231884058,
+        "eccentricity": 0.5702881373926046,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 91,
+        "area_px2": 148,
+        "centroid_x_px": 381.4864864864865,
+        "centroid_y_px": 252.30405405405406,
+        "eccentricity": 0.5236734113953144,
+        "perimeter_px": 46.384776310850235
+      },
+      {
+        "label": 92,
+        "area_px2": 105,
+        "centroid_x_px": 462.57142857142856,
+        "centroid_y_px": 254.89523809523808,
+        "eccentricity": 0.5247159634352061,
+        "perimeter_px": 36.970562748477136
+      },
+      {
+        "label": 93,
+        "area_px2": 70,
+        "centroid_x_px": 308.6142857142857,
+        "centroid_y_px": 257.0857142857143,
+        "eccentricity": 0.5573341360332006,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 94,
+        "area_px2": 62,
+        "centroid_x_px": 224.88709677419354,
+        "centroid_y_px": 261.5967741935484,
+        "eccentricity": 0.47536955738706843,
+        "perimeter_px": 25.899494936611664
+      },
+      {
+        "label": 95,
+        "area_px2": 246,
+        "centroid_x_px": 387.2560975609756,
+        "centroid_y_px": 265.6585365853659,
+        "eccentricity": 0.36262301803893054,
+        "perimeter_px": 67.698484809835
+      },
+      {
+        "label": 96,
+        "area_px2": 72,
+        "centroid_x_px": 477.22222222222223,
+        "centroid_y_px": 264.7916666666667,
+        "eccentricity": 0.5338673315615605,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 97,
+        "area_px2": 80,
+        "centroid_x_px": 304.6875,
+        "centroid_y_px": 269.725,
+        "eccentricity": 0.5319847180878563,
+        "perimeter_px": 30.97056274847714
+      },
+      {
+        "label": 98,
+        "area_px2": 146,
+        "centroid_x_px": 259.3013698630137,
+        "centroid_y_px": 272.7945205479452,
+        "eccentricity": 0.5266568047565099,
+        "perimeter_px": 42.384776310850235
+      },
+      {
+        "label": 99,
+        "area_px2": 179,
+        "centroid_x_px": 345.02793296089385,
+        "centroid_y_px": 272.2513966480447,
+        "eccentricity": 0.795255746265738,
+        "perimeter_px": 62.62741699796952
+      },
+      {
+        "label": 100,
+        "area_px2": 154,
+        "centroid_x_px": 470.47402597402595,
+        "centroid_y_px": 270.88961038961037,
+        "eccentricity": 0.8797232067219615,
+        "perimeter_px": 56.04163056034261
+      },
+      {
+        "label": 101,
+        "area_px2": 143,
+        "centroid_x_px": 443.35664335664336,
+        "centroid_y_px": 279.0699300699301,
+        "eccentricity": 0.6770409770716067,
+        "perimeter_px": 42.384776310850235
+      },
+      {
+        "label": 102,
+        "area_px2": 74,
+        "centroid_x_px": 506.6081081081081,
+        "centroid_y_px": 280.06756756756755,
+        "eccentricity": 0.49832450366470454,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 103,
+        "area_px2": 106,
+        "centroid_x_px": 224.96226415094338,
+        "centroid_y_px": 285.10377358490564,
+        "eccentricity": 0.6093220992938306,
+        "perimeter_px": 35.798989873223334
+      },
+      {
+        "label": 104,
+        "area_px2": 75,
+        "centroid_x_px": 306.36,
+        "centroid_y_px": 286.88,
+        "eccentricity": 0.4581814009755755,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 105,
+        "area_px2": 107,
+        "centroid_x_px": 396.4485981308411,
+        "centroid_y_px": 287.58878504672896,
+        "eccentricity": 0.5557014369164879,
+        "perimeter_px": 36.384776310850235
+      },
+      {
+        "label": 106,
+        "area_px2": 78,
+        "centroid_x_px": 485.38461538461536,
+        "centroid_y_px": 287.12820512820514,
+        "eccentricity": 0.16854807018558768,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 107,
+        "area_px2": 119,
+        "centroid_x_px": 285.4117647058824,
+        "centroid_y_px": 288.2436974789916,
+        "eccentricity": 0.47696532584945,
+        "perimeter_px": 38.72792206135786
+      },
+      {
+        "label": 108,
+        "area_px2": 113,
+        "centroid_x_px": 412.87610619469024,
+        "centroid_y_px": 290.6106194690266,
+        "eccentricity": 0.7269814108519742,
+        "perimeter_px": 38.384776310850235
+      },
+      {
+        "label": 109,
+        "area_px2": 140,
+        "centroid_x_px": 209.6,
+        "centroid_y_px": 291.5571428571429,
+        "eccentricity": 0.5065816238020301,
+        "perimeter_px": 41.798989873223334
+      },
+      {
+        "label": 110,
+        "area_px2": 80,
+        "centroid_x_px": 134.6,
+        "centroid_y_px": 292.9125,
+        "eccentricity": 0.45110596993877883,
+        "perimeter_px": 29.899494936611664
+      },
+      {
+        "label": 111,
+        "area_px2": 195,
+        "centroid_x_px": 5.666666666666667,
+        "centroid_y_px": 295.1025641025641,
+        "eccentricity": 0.4469729877886886,
+        "perimeter_px": 62.420310216782966
+      },
+      {
+        "label": 112,
+        "area_px2": 70,
+        "centroid_x_px": 384.27142857142854,
+        "centroid_y_px": 295.54285714285714,
+        "eccentricity": 0.8567795076330095,
+        "perimeter_px": 30.384776310850235
+      },
+      {
+        "label": 113,
+        "area_px2": 73,
+        "centroid_x_px": 467.8904109589041,
+        "centroid_y_px": 293.93150684931504,
+        "eccentricity": 0.4292824211616879,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 114,
+        "area_px2": 64,
+        "centroid_x_px": 331.0625,
+        "centroid_y_px": 295.03125,
+        "eccentricity": 0.37497706055716423,
+        "perimeter_px": 27.31370849898476
+      },
+      {
+        "label": 115,
+        "area_px2": 109,
+        "centroid_x_px": 427.1651376146789,
+        "centroid_y_px": 295.1559633027523,
+        "eccentricity": 0.6265384958213439,
+        "perimeter_px": 36.384776310850235
+      },
+      {
+        "label": 116,
+        "area_px2": 76,
+        "centroid_x_px": 262.7631578947368,
+        "centroid_y_px": 297.0921052631579,
+        "eccentricity": 0.6326613110881164,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 117,
+        "area_px2": 81,
+        "centroid_x_px": 109.81481481481481,
+        "centroid_y_px": 298.18518518518516,
+        "eccentricity": 0.6694500643321273,
+        "perimeter_px": 31.556349186104043
+      },
+      {
+        "label": 118,
+        "area_px2": 68,
+        "centroid_x_px": 312.05882352941177,
+        "centroid_y_px": 299.97058823529414,
+        "eccentricity": 0.23232244219281256,
+        "perimeter_px": 27.31370849898476
+      },
+      {
+        "label": 119,
+        "area_px2": 74,
+        "centroid_x_px": 13.5,
+        "centroid_y_px": 304.9864864864865,
+        "eccentricity": 0.7307457185268457,
+        "perimeter_px": 30.31370849898476
+      },
+      {
+        "label": 120,
+        "area_px2": 75,
+        "centroid_x_px": 496.49333333333334,
+        "centroid_y_px": 306.44,
+        "eccentricity": 0.5404469321866076,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 121,
+        "area_px2": 72,
+        "centroid_x_px": 275.6111111111111,
+        "centroid_y_px": 308.0416666666667,
+        "eccentricity": 0.5705856037619963,
+        "perimeter_px": 28.72792206135785
+      },
+      {
+        "label": 122,
+        "area_px2": 74,
+        "centroid_x_px": 448.4054054054054,
+        "centroid_y_px": 307.8783783783784,
+        "eccentricity": 0.364188723781385,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 123,
+        "area_px2": 46,
+        "centroid_x_px": 509.0869565217391,
+        "centroid_y_px": 308.5,
+        "eccentricity": 0.8221483380228167,
+        "perimeter_px": 24.485281374238568
+      },
+      {
+        "label": 124,
+        "area_px2": 98,
+        "centroid_x_px": 248.0408163265306,
+        "centroid_y_px": 308.9591836734694,
+        "eccentricity": 0.20181301791606104,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 125,
+        "area_px2": 85,
+        "centroid_x_px": 366.3411764705882,
+        "centroid_y_px": 309.4470588235294,
+        "eccentricity": 0.7191020046377168,
+        "perimeter_px": 32.72792206135786
+      },
+      {
+        "label": 126,
+        "area_px2": 83,
+        "centroid_x_px": 475.5421686746988,
+        "centroid_y_px": 308.7590361445783,
+        "eccentricity": 0.6109405529112896,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 127,
+        "area_px2": 118,
+        "centroid_x_px": 182.25423728813558,
+        "centroid_y_px": 309.89830508474574,
+        "eccentricity": 0.6009189261808555,
+        "perimeter_px": 38.14213562373095
+      },
+      {
+        "label": 128,
+        "area_px2": 85,
+        "centroid_x_px": 75.0,
+        "centroid_y_px": 313.2823529411765,
+        "eccentricity": 0.6497821680768452,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 129,
+        "area_px2": 77,
+        "centroid_x_px": 321.06493506493507,
+        "centroid_y_px": 314.53246753246754,
+        "eccentricity": 0.680056049767257,
+        "perimeter_px": 29.89949493661166
+      },
+      {
+        "label": 130,
+        "area_px2": 136,
+        "centroid_x_px": 216.71323529411765,
+        "centroid_y_px": 315.2132352941176,
+        "eccentricity": 0.21243594780892086,
+        "perimeter_px": 40.970562748477136
+      },
+      {
+        "label": 131,
+        "area_px2": 81,
+        "centroid_x_px": 417.7654320987654,
+        "centroid_y_px": 315.5679012345679,
+        "eccentricity": 0.4178241889886358,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 132,
+        "area_px2": 75,
+        "centroid_x_px": 456.2133333333333,
+        "centroid_y_px": 315.2266666666667,
+        "eccentricity": 0.5124857796016532,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 133,
+        "area_px2": 87,
+        "centroid_x_px": 390.8045977011494,
+        "centroid_y_px": 316.0919540229885,
+        "eccentricity": 0.5770952206468991,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 134,
+        "area_px2": 74,
+        "centroid_x_px": 426.9864864864865,
+        "centroid_y_px": 317.52702702702703,
+        "eccentricity": 0.7545765251846643,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 135,
+        "area_px2": 84,
+        "centroid_x_px": 93.58333333333333,
+        "centroid_y_px": 319.48809523809524,
+        "eccentricity": 0.4786073199456061,
+        "perimeter_px": 31.31370849898476
+      },
+      {
+        "label": 136,
+        "area_px2": 173,
+        "centroid_x_px": 121.39306358381504,
+        "centroid_y_px": 317.728323699422,
+        "eccentricity": 0.8250384976955054,
+        "perimeter_px": 54.2842712474619
+      },
+      {
+        "label": 137,
+        "area_px2": 86,
+        "centroid_x_px": 504.5232558139535,
+        "centroid_y_px": 320.04651162790697,
+        "eccentricity": 0.7296887552464936,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 138,
+        "area_px2": 81,
+        "centroid_x_px": 437.24691358024694,
+        "centroid_y_px": 321.3333333333333,
+        "eccentricity": 0.6857365951862232,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 139,
+        "area_px2": 117,
+        "centroid_x_px": 186.4188034188034,
+        "centroid_y_px": 321.65811965811963,
+        "eccentricity": 0.6781864872290677,
+        "perimeter_px": 39.79898987322333
+      },
+      {
+        "label": 140,
+        "area_px2": 87,
+        "centroid_x_px": 259.81609195402297,
+        "centroid_y_px": 322.08045977011494,
+        "eccentricity": 0.7226605160301581,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 141,
+        "area_px2": 118,
+        "centroid_x_px": 475.2118644067797,
+        "centroid_y_px": 322.64406779661016,
+        "eccentricity": 0.4807327005730058,
+        "perimeter_px": 37.798989873223334
+      },
+      {
+        "label": 142,
+        "area_px2": 185,
+        "centroid_x_px": 220.4108108108108,
+        "centroid_y_px": 328.9081081081081,
+        "eccentricity": 0.7172275320852314,
+        "perimeter_px": 53.45584412271571
+      },
+      {
+        "label": 143,
+        "area_px2": 151,
+        "centroid_x_px": 312.79470198675494,
+        "centroid_y_px": 329.44370860927154,
+        "eccentricity": 0.5632274929635146,
+        "perimeter_px": 44.04163056034261
+      },
+      {
+        "label": 144,
+        "area_px2": 69,
+        "centroid_x_px": 445.7826086956522,
+        "centroid_y_px": 328.94202898550725,
+        "eccentricity": 0.4270579952391052,
+        "perimeter_px": 27.899494936611667
+      },
+      {
+        "label": 145,
+        "area_px2": 88,
+        "centroid_x_px": 188.6931818181818,
+        "centroid_y_px": 331.85227272727275,
+        "eccentricity": 0.4261737474193718,
+        "perimeter_px": 32.72792206135786
+      },
+      {
+        "label": 146,
+        "area_px2": 77,
+        "centroid_x_px": 295.5584415584416,
+        "centroid_y_px": 331.97402597402595,
+        "eccentricity": 0.39801986847175846,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 147,
+        "area_px2": 85,
+        "centroid_x_px": 384.38823529411764,
+        "centroid_y_px": 334.8235294117647,
+        "eccentricity": 0.470588552994862,
+        "perimeter_px": 31.798989873223327
+      },
+      {
+        "label": 148,
+        "area_px2": 77,
+        "centroid_x_px": 124.64935064935065,
+        "centroid_y_px": 335.93506493506493,
+        "eccentricity": 0.8015252399503359,
+        "perimeter_px": 31.899494936611667
+      },
+      {
+        "label": 149,
+        "area_px2": 83,
+        "centroid_x_px": 350.0120481927711,
+        "centroid_y_px": 335.7951807228916,
+        "eccentricity": 0.5144850356610792,
+        "perimeter_px": 31.899494936611664
+      },
+      {
+        "label": 150,
+        "area_px2": 90,
+        "centroid_x_px": 229.3111111111111,
+        "centroid_y_px": 338.4555555555556,
+        "eccentricity": 0.589817104215345,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 151,
+        "area_px2": 61,
+        "centroid_x_px": 269.08196721311475,
+        "centroid_y_px": 338.88524590163934,
+        "eccentricity": 0.49392591105799083,
+        "perimeter_px": 26.727922061357855
+      },
+      {
+        "label": 152,
+        "area_px2": 134,
+        "centroid_x_px": 489.1865671641791,
+        "centroid_y_px": 340.1865671641791,
+        "eccentricity": 0.4842767177600363,
+        "perimeter_px": 41.21320343559643
+      },
+      {
+        "label": 153,
+        "area_px2": 128,
+        "centroid_x_px": 212.9609375,
+        "centroid_y_px": 341.8203125,
+        "eccentricity": 0.6199310050200488,
+        "perimeter_px": 40.798989873223334
+      },
+      {
+        "label": 154,
+        "area_px2": 156,
+        "centroid_x_px": 360.9166666666667,
+        "centroid_y_px": 341.7435897435897,
+        "eccentricity": 0.7573921272365042,
+        "perimeter_px": 48.97056274847714
+      },
+      {
+        "label": 155,
+        "area_px2": 83,
+        "centroid_x_px": 406.3734939759036,
+        "centroid_y_px": 342.2048192771084,
+        "eccentricity": 0.3715209992138749,
+        "perimeter_px": 30.727922061357855
+      },
+      {
+        "label": 156,
+        "area_px2": 80,
+        "centroid_x_px": 99.1375,
+        "centroid_y_px": 343.6125,
+        "eccentricity": 0.670056778144282,
+        "perimeter_px": 30.970562748477143
+      },
+      {
+        "label": 157,
+        "area_px2": 149,
+        "centroid_x_px": 332.5704697986577,
+        "centroid_y_px": 345.22147651006713,
+        "eccentricity": 0.6849501724709611,
+        "perimeter_px": 44.384776310850235
+      },
+      {
+        "label": 158,
+        "area_px2": 66,
+        "centroid_x_px": 16.666666666666668,
+        "centroid_y_px": 344.74242424242425,
+        "eccentricity": 0.557579677081051,
+        "perimeter_px": 28.14213562373095
+      },
+      {
+        "label": 159,
+        "area_px2": 145,
+        "centroid_x_px": 437.2689655172414,
+        "centroid_y_px": 348.50344827586207,
+        "eccentricity": 0.7659620550737793,
+        "perimeter_px": 46.04163056034262
+      },
+      {
+        "label": 160,
+        "area_px2": 91,
+        "centroid_x_px": 203.26373626373626,
+        "centroid_y_px": 348.1868131868132,
+        "eccentricity": 0.49403370373314726,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 161,
+        "area_px2": 122,
+        "centroid_x_px": 456.4672131147541,
+        "centroid_y_px": 349.04918032786884,
+        "eccentricity": 0.5819791900677839,
+        "perimeter_px": 38.384776310850235
+      },
+      {
+        "label": 162,
+        "area_px2": 133,
+        "centroid_x_px": 423.54887218045116,
+        "centroid_y_px": 349.69172932330827,
+        "eccentricity": 0.5336308808128798,
+        "perimeter_px": 40.62741699796952
+      },
+      {
+        "label": 163,
+        "area_px2": 75,
+        "centroid_x_px": 286.81333333333333,
+        "centroid_y_px": 349.6533333333333,
+        "eccentricity": 0.48228897675356364,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 164,
+        "area_px2": 115,
+        "centroid_x_px": 249.38260869565218,
+        "centroid_y_px": 355.2869565217391,
+        "eccentricity": 0.6889083736198136,
+        "perimeter_px": 37.55634918610404
+      },
+      {
+        "label": 165,
+        "area_px2": 84,
+        "centroid_x_px": 309.2738095238095,
+        "centroid_y_px": 354.5238095238095,
+        "eccentricity": 0.7257100574155882,
+        "perimeter_px": 32.384776310850235
+      },
+      {
+        "label": 166,
+        "area_px2": 72,
+        "centroid_x_px": 379.2361111111111,
+        "centroid_y_px": 353.7638888888889,
+        "eccentricity": 0.5229518316833622,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 167,
+        "area_px2": 90,
+        "centroid_x_px": 479.0,
+        "centroid_y_px": 357.5,
+        "eccentricity": 0.48795095710121994,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 168,
+        "area_px2": 92,
+        "centroid_x_px": 175.80434782608697,
+        "centroid_y_px": 357.6630434782609,
+        "eccentricity": 0.6929918444842537,
+        "perimeter_px": 34.384776310850235
+      },
+      {
+        "label": 169,
+        "area_px2": 76,
+        "centroid_x_px": 35.9078947368421,
+        "centroid_y_px": 359.3421052631579,
+        "eccentricity": 0.4437157908898583,
+        "perimeter_px": 29.556349186104043
+      },
+      {
+        "label": 170,
+        "area_px2": 83,
+        "centroid_x_px": 491.49397590361446,
+        "centroid_y_px": 358.86746987951807,
+        "eccentricity": 0.4475473564507735,
+        "perimeter_px": 31.556349186104047
+      },
+      {
+        "label": 171,
+        "area_px2": 130,
+        "centroid_x_px": 133.1153846153846,
+        "centroid_y_px": 360.7692307692308,
+        "eccentricity": 0.5450311602089696,
+        "perimeter_px": 40.62741699796952
+      },
+      {
+        "label": 172,
+        "area_px2": 70,
+        "centroid_x_px": 186.21428571428572,
+        "centroid_y_px": 363.24285714285713,
+        "eccentricity": 0.5333359363632623,
+        "perimeter_px": 29.556349186104043
+      },
+      {
+        "label": 173,
+        "area_px2": 76,
+        "centroid_x_px": 240.14473684210526,
+        "centroid_y_px": 364.1842105263158,
+        "eccentricity": 0.7263616426467498,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 174,
+        "area_px2": 199,
+        "centroid_x_px": 403.643216080402,
+        "centroid_y_px": 359.5829145728643,
+        "eccentricity": 0.8711251716148158,
+        "perimeter_px": 59.11269837220809
+      },
+      {
+        "label": 175,
+        "area_px2": 120,
+        "centroid_x_px": 435.35833333333335,
+        "centroid_y_px": 363.48333333333335,
+        "eccentricity": 0.41236566049158097,
+        "perimeter_px": 38.62741699796952
+      },
+      {
+        "label": 176,
+        "area_px2": 52,
+        "centroid_x_px": 509.34615384615387,
+        "centroid_y_px": 363.0576923076923,
+        "eccentricity": 0.9133600597073309,
+        "perimeter_px": 28.485281374238568
+      },
+      {
+        "label": 177,
+        "area_px2": 74,
+        "centroid_x_px": 14.702702702702704,
+        "centroid_y_px": 363.86486486486484,
+        "eccentricity": 0.4467789514849932,
+        "perimeter_px": 28.727922061357855
+      },
+      {
+        "label": 178,
+        "area_px2": 82,
+        "centroid_x_px": 338.0,
+        "centroid_y_px": 363.5609756097561,
+        "eccentricity": 0.6459917033197694,
+        "perimeter_px": 30.970562748477143
+      },
+      {
+        "label": 179,
+        "area_px2": 83,
+        "centroid_x_px": 355.48192771084337,
+        "centroid_y_px": 364.71084337349396,
+        "eccentricity": 0.6660368291322596,
+        "perimeter_px": 32.384776310850235
+      },
+      {
+        "label": 180,
+        "area_px2": 154,
+        "centroid_x_px": 267.0844155844156,
+        "centroid_y_px": 366.038961038961,
+        "eccentricity": 0.4939676889986806,
+        "perimeter_px": 44.62741699796952
+      },
+      {
+        "label": 181,
+        "area_px2": 135,
+        "centroid_x_px": 291.97037037037035,
+        "centroid_y_px": 366.1925925925926,
+        "eccentricity": 0.5455349058608046,
+        "perimeter_px": 40.38477631085024
+      },
+      {
+        "label": 182,
+        "area_px2": 77,
+        "centroid_x_px": 420.02597402597405,
+        "centroid_y_px": 367.93506493506493,
+        "eccentricity": 0.6383273740839194,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 183,
+        "area_px2": 118,
+        "centroid_x_px": 226.22881355932202,
+        "centroid_y_px": 370.47457627118644,
+        "eccentricity": 0.4124353425656389,
+        "perimeter_px": 36.97056274847714
+      },
+      {
+        "label": 184,
+        "area_px2": 138,
+        "centroid_x_px": 392.6014492753623,
+        "centroid_y_px": 372.8840579710145,
+        "eccentricity": 0.7200270537266187,
+        "perimeter_px": 43.55634918610404
+      },
+      {
+        "label": 185,
+        "area_px2": 88,
+        "centroid_x_px": 484.96590909090907,
+        "centroid_y_px": 375.22727272727275,
+        "eccentricity": 0.4770721574555144,
+        "perimeter_px": 33.31370849898476
+      },
+      {
+        "label": 186,
+        "area_px2": 100,
+        "centroid_x_px": 441.44,
+        "centroid_y_px": 377.49,
+        "eccentricity": 0.6256037650801987,
+        "perimeter_px": 34.72792206135786
+      },
+      {
+        "label": 187,
+        "area_px2": 89,
+        "centroid_x_px": 375.23595505617976,
+        "centroid_y_px": 377.08988764044943,
+        "eccentricity": 0.6465739488779345,
+        "perimeter_px": 32.72792206135785
+      },
+      {
+        "label": 188,
+        "area_px2": 83,
+        "centroid_x_px": 242.34939759036143,
+        "centroid_y_px": 378.855421686747,
+        "eccentricity": 0.7125046344371379,
+        "perimeter_px": 31.556349186104043
+      },
+      {
+        "label": 189,
+        "area_px2": 83,
+        "centroid_x_px": 366.1566265060241,
+        "centroid_y_px": 378.7590361445783,
+        "eccentricity": 0.7503970872882039,
+        "perimeter_px": 32.970562748477136
+      },
+      {
+        "label": 190,
+        "area_px2": 87,
+        "centroid_x_px": 413.1954022988506,
+        "centroid_y_px": 378.64367816091954,
+        "eccentricity": 0.574162072331289,
+        "perimeter_px": 32.970562748477136
+      },
+      {
+        "label": 191,
+        "area_px2": 107,
+        "centroid_x_px": 61.89719626168224,
+        "centroid_y_px": 379.23364485981307,
+        "eccentricity": 0.5883330464030095,
+        "perimeter_px": 36.14213562373095
+      },
+      {
+        "label": 192,
+        "area_px2": 118,
+        "centroid_x_px": 455.3728813559322,
+        "centroid_y_px": 379.4406779661017,
+        "eccentricity": 0.14992411075524525,
+        "perimeter_px": 37.55634918610404
+      },
+      {
+        "label": 193,
+        "area_px2": 75,
+        "centroid_x_px": 170.18666666666667,
+        "centroid_y_px": 380.4266666666667,
+        "eccentricity": 0.5557519728202255,
+        "perimeter_px": 29.556349186104047
+      },
+      {
+        "label": 194,
+        "area_px2": 195,
+        "centroid_x_px": 198.99487179487178,
+        "centroid_y_px": 382.03076923076924,
+        "eccentricity": 0.8145153745743883,
+        "perimeter_px": 56.2842712474619
+      },
+      {
+        "label": 195,
+        "area_px2": 70,
+        "centroid_x_px": 138.25714285714287,
+        "centroid_y_px": 382.7857142857143,
+        "eccentricity": 0.5139159274932159,
+        "perimeter_px": 28.72792206135785
+      },
+      {
+        "label": 196,
+        "area_px2": 110,
+        "centroid_x_px": 212.28181818181818,
+        "centroid_y_px": 385.22727272727275,
+        "eccentricity": 0.7418817059087728,
+        "perimeter_px": 37.55634918610404
+      },
+      {
+        "label": 197,
+        "area_px2": 78,
+        "centroid_x_px": 229.01282051282053,
+        "centroid_y_px": 382.93589743589746,
+        "eccentricity": 0.5839240151217676,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 198,
+        "area_px2": 78,
+        "centroid_x_px": 302.0897435897436,
+        "centroid_y_px": 383.1666666666667,
+        "eccentricity": 0.6910737924958246,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 199,
+        "area_px2": 126,
+        "centroid_x_px": 348.468253968254,
+        "centroid_y_px": 386.58730158730157,
+        "eccentricity": 0.33089969830302574,
+        "perimeter_px": 39.55634918610404
+      },
+      {
+        "label": 200,
+        "area_px2": 126,
+        "centroid_x_px": 504.8095238095238,
+        "centroid_y_px": 386.35714285714283,
+        "eccentricity": 0.5690757956387589,
+        "perimeter_px": 40.04163056034261
+      },
+      {
+        "label": 201,
+        "area_px2": 109,
+        "centroid_x_px": 402.04587155963304,
+        "centroid_y_px": 389.302752293578,
+        "eccentricity": 0.44388753266398134,
+        "perimeter_px": 35.55634918610404
+      },
+      {
+        "label": 202,
+        "area_px2": 82,
+        "centroid_x_px": 416.1829268292683,
+        "centroid_y_px": 389.0731707317073,
+        "eccentricity": 0.4426028025513623,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 203,
+        "area_px2": 135,
+        "centroid_x_px": 22.0,
+        "centroid_y_px": 391.3703703703704,
+        "eccentricity": 0.5657792995915124,
+        "perimeter_px": 41.798989873223334
+      },
+      {
+        "label": 204,
+        "area_px2": 113,
+        "centroid_x_px": 39.51327433628319,
+        "centroid_y_px": 390.6194690265487,
+        "eccentricity": 0.5683691343741513,
+        "perimeter_px": 36.97056274847714
+      },
+      {
+        "label": 205,
+        "area_px2": 131,
+        "centroid_x_px": 331.1832061068702,
+        "centroid_y_px": 391.8625954198473,
+        "eccentricity": 0.5789776663881436,
+        "perimeter_px": 40.04163056034261
+      },
+      {
+        "label": 206,
+        "area_px2": 83,
+        "centroid_x_px": 151.55421686746988,
+        "centroid_y_px": 392.5421686746988,
+        "eccentricity": 0.5167756910243442,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 207,
+        "area_px2": 104,
+        "centroid_x_px": 471.75,
+        "centroid_y_px": 392.65384615384613,
+        "eccentricity": 0.3908650925675234,
+        "perimeter_px": 36.14213562373095
+      },
+      {
+        "label": 208,
+        "area_px2": 161,
+        "centroid_x_px": 272.3229813664596,
+        "centroid_y_px": 395.14906832298135,
+        "eccentricity": 0.5150558172589084,
+        "perimeter_px": 44.384776310850235
+      },
+      {
+        "label": 209,
+        "area_px2": 167,
+        "centroid_x_px": 186.51497005988023,
+        "centroid_y_px": 396.34730538922156,
+        "eccentricity": 0.7107361830407596,
+        "perimeter_px": 47.79898987322333
+      },
+      {
+        "label": 210,
+        "area_px2": 209,
+        "centroid_x_px": 386.3205741626794,
+        "centroid_y_px": 394.00956937799043,
+        "eccentricity": 0.8518822011550706,
+        "perimeter_px": 64.5269119345812
+      },
+      {
+        "label": 211,
+        "area_px2": 90,
+        "centroid_x_px": 304.8,
+        "centroid_y_px": 402.22222222222223,
+        "eccentricity": 0.572466920618344,
+        "perimeter_px": 32.97056274847714
+      },
+      {
+        "label": 212,
+        "area_px2": 72,
+        "centroid_x_px": 197.20833333333334,
+        "centroid_y_px": 403.18055555555554,
+        "eccentricity": 0.5351324835486245,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 213,
+        "area_px2": 71,
+        "centroid_x_px": 3.859154929577465,
+        "centroid_y_px": 404.2112676056338,
+        "eccentricity": 0.4790205147976819,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 214,
+        "area_px2": 88,
+        "centroid_x_px": 233.47727272727272,
+        "centroid_y_px": 404.2386363636364,
+        "eccentricity": 0.685494739244934,
+        "perimeter_px": 33.798989873223334
+      },
+      {
+        "label": 215,
+        "area_px2": 91,
+        "centroid_x_px": 63.48351648351648,
+        "centroid_y_px": 404.54945054945057,
+        "eccentricity": 0.6828364636556047,
+        "perimeter_px": 32.970562748477136
+      },
+      {
+        "label": 216,
+        "area_px2": 79,
+        "centroid_x_px": 422.8101265822785,
+        "centroid_y_px": 405.34177215189874,
+        "eccentricity": 0.5121669873335757,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 217,
+        "area_px2": 186,
+        "centroid_x_px": 444.10215053763443,
+        "centroid_y_px": 403.4139784946237,
+        "eccentricity": 0.7039511664595317,
+        "perimeter_px": 50.62741699796952
+      },
+      {
+        "label": 218,
+        "area_px2": 73,
+        "centroid_x_px": 389.6027397260274,
+        "centroid_y_px": 408.54794520547944,
+        "eccentricity": 0.6636085678463634,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 219,
+        "area_px2": 95,
+        "centroid_x_px": 366.82105263157894,
+        "centroid_y_px": 409.14736842105265,
+        "eccentricity": 0.5129263590409053,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 220,
+        "area_px2": 300,
+        "centroid_x_px": 497.37,
+        "centroid_y_px": 406.39666666666665,
+        "eccentricity": 0.7011267099267056,
+        "perimeter_px": 69.94112549695427
+      },
+      {
+        "label": 221,
+        "area_px2": 90,
+        "centroid_x_px": 238.73333333333332,
+        "centroid_y_px": 411.8888888888889,
+        "eccentricity": 0.6707056448509584,
+        "perimeter_px": 33.798989873223334
+      },
+      {
+        "label": 222,
+        "area_px2": 75,
+        "centroid_x_px": 461.5466666666667,
+        "centroid_y_px": 413.26666666666665,
+        "eccentricity": 0.5962513862584078,
+        "perimeter_px": 29.556349186104043
+      },
+      {
+        "label": 223,
+        "area_px2": 74,
+        "centroid_x_px": 479.7972972972973,
+        "centroid_y_px": 415.22972972972974,
+        "eccentricity": 0.5482525569969117,
+        "perimeter_px": 30.142135623730947
+      },
+      {
+        "label": 224,
+        "area_px2": 88,
+        "centroid_x_px": 219.8181818181818,
+        "centroid_y_px": 415.82954545454544,
+        "eccentricity": 0.5958138784166779,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 225,
+        "area_px2": 122,
+        "centroid_x_px": 284.3114754098361,
+        "centroid_y_px": 415.672131147541,
+        "eccentricity": 0.3719955393846982,
+        "perimeter_px": 38.384776310850235
+      },
+      {
+        "label": 226,
+        "area_px2": 104,
+        "centroid_x_px": 328.09615384615387,
+        "centroid_y_px": 416.4423076923077,
+        "eccentricity": 0.40961195462801836,
+        "perimeter_px": 35.55634918610404
+      },
+      {
+        "label": 227,
+        "area_px2": 77,
+        "centroid_x_px": 394.09090909090907,
+        "centroid_y_px": 418.4805194805195,
+        "eccentricity": 0.19526265379230343,
+        "perimeter_px": 30.97056274847714
+      },
+      {
+        "label": 228,
+        "area_px2": 170,
+        "centroid_x_px": 74.1,
+        "centroid_y_px": 421.8,
+        "eccentricity": 0.7996886765231482,
+        "perimeter_px": 50.384776310850235
+      },
+      {
+        "label": 229,
+        "area_px2": 60,
+        "centroid_x_px": 344.0,
+        "centroid_y_px": 419.5,
+        "eccentricity": 0.43936087067869883,
+        "perimeter_px": 25.31370849898476
+      },
+      {
+        "label": 230,
+        "area_px2": 73,
+        "centroid_x_px": 409.4109589041096,
+        "centroid_y_px": 418.3835616438356,
+        "eccentricity": 0.48292393053705657,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 231,
+        "area_px2": 133,
+        "centroid_x_px": 143.14285714285714,
+        "centroid_y_px": 419.3984962406015,
+        "eccentricity": 0.7039957994688615,
+        "perimeter_px": 41.798989873223334
+      },
+      {
+        "label": 232,
+        "area_px2": 84,
+        "centroid_x_px": 255.3452380952381,
+        "centroid_y_px": 420.2261904761905,
+        "eccentricity": 0.5388834941804327,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 233,
+        "area_px2": 99,
+        "centroid_x_px": 444.2020202020202,
+        "centroid_y_px": 420.5050505050505,
+        "eccentricity": 0.7768176132002468,
+        "perimeter_px": 35.55634918610404
+      },
+      {
+        "label": 234,
+        "area_px2": 102,
+        "centroid_x_px": 245.55882352941177,
+        "centroid_y_px": 421.8333333333333,
+        "eccentricity": 0.5550002999875038,
+        "perimeter_px": 35.55634918610404
+      },
+      {
+        "label": 235,
+        "area_px2": 98,
+        "centroid_x_px": 265.4795918367347,
+        "centroid_y_px": 422.48979591836735,
+        "eccentricity": 0.375756210170451,
+        "perimeter_px": 34.970562748477136
+      },
+      {
+        "label": 236,
+        "area_px2": 116,
+        "centroid_x_px": 360.80172413793105,
+        "centroid_y_px": 422.61206896551727,
+        "eccentricity": 0.5818009828935099,
+        "perimeter_px": 37.55634918610404
+      },
+      {
+        "label": 237,
+        "area_px2": 113,
+        "centroid_x_px": 34.663716814159294,
+        "centroid_y_px": 424.4159292035398,
+        "eccentricity": 0.35972661293193764,
+        "perimeter_px": 36.384776310850235
+      },
+      {
+        "label": 238,
+        "area_px2": 85,
+        "centroid_x_px": 464.0470588235294,
+        "centroid_y_px": 424.9529411764706,
+        "eccentricity": 0.4929249641063779,
+        "perimeter_px": 31.79898987322333
+      },
+      {
+        "label": 239,
+        "area_px2": 122,
+        "centroid_x_px": 55.549180327868854,
+        "centroid_y_px": 426.92622950819674,
+        "eccentricity": 0.7350526861349479,
+        "perimeter_px": 39.798989873223334
+      },
+      {
+        "label": 240,
+        "area_px2": 117,
+        "centroid_x_px": 404.61538461538464,
+        "centroid_y_px": 427.11965811965814,
+        "eccentricity": 0.45475006835733667,
+        "perimeter_px": 37.89949493661167
+      },
+      {
+        "label": 241,
+        "area_px2": 142,
+        "centroid_x_px": 6.767605633802817,
+        "centroid_y_px": 429.6056338028169,
+        "eccentricity": 0.6306815530815135,
+        "perimeter_px": 42.384776310850235
+      },
+      {
+        "label": 242,
+        "area_px2": 89,
+        "centroid_x_px": 485.685393258427,
+        "centroid_y_px": 430.561797752809,
+        "eccentricity": 0.6419996374948774,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 243,
+        "area_px2": 59,
+        "centroid_x_px": 345.3050847457627,
+        "centroid_y_px": 431.20338983050846,
+        "eccentricity": 0.6882493996592844,
+        "perimeter_px": 26.485281374238568
+      },
+      {
+        "label": 244,
+        "area_px2": 165,
+        "centroid_x_px": 292.1393939393939,
+        "centroid_y_px": 433.2121212121212,
+        "eccentricity": 0.7062823819341851,
+        "perimeter_px": 47.21320343559643
+      },
+      {
+        "label": 245,
+        "area_px2": 73,
+        "centroid_x_px": 76.01369863013699,
+        "centroid_y_px": 436.4657534246575,
+        "eccentricity": 0.47842088502082564,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 246,
+        "area_px2": 116,
+        "centroid_x_px": 108.11206896551724,
+        "centroid_y_px": 437.1551724137931,
+        "eccentricity": 0.6325567633140325,
+        "perimeter_px": 38.14213562373095
+      },
+      {
+        "label": 247,
+        "area_px2": 85,
+        "centroid_x_px": 454.8941176470588,
+        "centroid_y_px": 437.1411764705882,
+        "eccentricity": 0.5205108814848763,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 248,
+        "area_px2": 151,
+        "centroid_x_px": 324.92715231788077,
+        "centroid_y_px": 439.4635761589404,
+        "eccentricity": 0.5904324700427172,
+        "perimeter_px": 42.970562748477136
+      },
+      {
+        "label": 249,
+        "area_px2": 85,
+        "centroid_x_px": 376.56470588235294,
+        "centroid_y_px": 439.1411764705882,
+        "eccentricity": 0.6958567680779704,
+        "perimeter_px": 33.31370849898476
+      },
+      {
+        "label": 250,
+        "area_px2": 82,
+        "centroid_x_px": 474.8170731707317,
+        "centroid_y_px": 440.3170731707317,
+        "eccentricity": 0.7003478548545161,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 251,
+        "area_px2": 88,
+        "centroid_x_px": 48.88636363636363,
+        "centroid_y_px": 442.92045454545456,
+        "eccentricity": 0.6227057024177907,
+        "perimeter_px": 32.970562748477136
+      },
+      {
+        "label": 252,
+        "area_px2": 120,
+        "centroid_x_px": 144.775,
+        "centroid_y_px": 443.40833333333336,
+        "eccentricity": 0.7996845189663241,
+        "perimeter_px": 40.384776310850235
+      },
+      {
+        "label": 253,
+        "area_px2": 70,
+        "centroid_x_px": 24.5,
+        "centroid_y_px": 445.42857142857144,
+        "eccentricity": 0.3933429802715551,
+        "perimeter_px": 28.970562748477143
+      },
+      {
+        "label": 254,
+        "area_px2": 87,
+        "centroid_x_px": 417.51724137931035,
+        "centroid_y_px": 445.1264367816092,
+        "eccentricity": 0.4688843969016981,
+        "perimeter_px": 31.556349186104043
+      },
+      {
+        "label": 255,
+        "area_px2": 95,
+        "centroid_x_px": 383.5473684210526,
+        "centroid_y_px": 447.6421052631579,
+        "eccentricity": 0.5548019955050109,
+        "perimeter_px": 34.14213562373095
+      },
+      {
+        "label": 256,
+        "area_px2": 79,
+        "centroid_x_px": 497.69620253164555,
+        "centroid_y_px": 447.30379746835445,
+        "eccentricity": 0.5374526522947827,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 257,
+        "area_px2": 96,
+        "centroid_x_px": 352.5,
+        "centroid_y_px": 449.0,
+        "eccentricity": 0.6505663029413847,
+        "perimeter_px": 33.31370849898476
+      },
+      {
+        "label": 258,
+        "area_px2": 99,
+        "centroid_x_px": 460.5656565656566,
+        "centroid_y_px": 452.92929292929296,
+        "eccentricity": 0.6964777264098506,
+        "perimeter_px": 34.970562748477136
+      },
+      {
+        "label": 259,
+        "area_px2": 166,
+        "centroid_x_px": 267.3734939759036,
+        "centroid_y_px": 453.71084337349396,
+        "eccentricity": 0.7253593353089229,
+        "perimeter_px": 46.04163056034262
+      },
+      {
+        "label": 260,
+        "area_px2": 68,
+        "centroid_x_px": 22.058823529411764,
+        "centroid_y_px": 454.9264705882353,
+        "eccentricity": 0.6490897491185639,
+        "perimeter_px": 29.798989873223327
+      },
+      {
+        "label": 261,
+        "area_px2": 76,
+        "centroid_x_px": 67.85526315789474,
+        "centroid_y_px": 454.80263157894734,
+        "eccentricity": 0.5645952059755059,
+        "perimeter_px": 30.727922061357855
+      },
+      {
+        "label": 262,
+        "area_px2": 108,
+        "centroid_x_px": 507.48148148148147,
+        "centroid_y_px": 456.6111111111111,
+        "eccentricity": 0.7489712089973196,
+        "perimeter_px": 38.48528137423857
+      },
+      {
+        "label": 263,
+        "area_px2": 97,
+        "centroid_x_px": 407.30927835051546,
+        "centroid_y_px": 458.3917525773196,
+        "eccentricity": 0.5692167259988135,
+        "perimeter_px": 33.55634918610404
+      },
+      {
+        "label": 264,
+        "area_px2": 78,
+        "centroid_x_px": 51.717948717948715,
+        "centroid_y_px": 459.3205128205128,
+        "eccentricity": 0.4268649211393409,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 265,
+        "area_px2": 131,
+        "centroid_x_px": 330.1679389312977,
+        "centroid_y_px": 459.55725190839695,
+        "eccentricity": 0.6577178730788531,
+        "perimeter_px": 40.384776310850235
+      },
+      {
+        "label": 266,
+        "area_px2": 77,
+        "centroid_x_px": 385.94805194805195,
+        "centroid_y_px": 463.3246753246753,
+        "eccentricity": 0.7445492791249929,
+        "perimeter_px": 31.556349186104043
+      },
+      {
+        "label": 267,
+        "area_px2": 106,
+        "centroid_x_px": 34.9622641509434,
+        "centroid_y_px": 464.0660377358491,
+        "eccentricity": 0.6969823719737979,
+        "perimeter_px": 37.10660171779821
+      },
+      {
+        "label": 268,
+        "area_px2": 81,
+        "centroid_x_px": 480.4567901234568,
+        "centroid_y_px": 465.9753086419753,
+        "eccentricity": 0.8014371291690168,
+        "perimeter_px": 32.14213562373095
+      },
+      {
+        "label": 269,
+        "area_px2": 88,
+        "centroid_x_px": 24.625,
+        "centroid_y_px": 467.64772727272725,
+        "eccentricity": 0.47155575115806914,
+        "perimeter_px": 32.72792206135785
+      },
+      {
+        "label": 270,
+        "area_px2": 78,
+        "centroid_x_px": 492.53846153846155,
+        "centroid_y_px": 468.5,
+        "eccentricity": 0.774393479425187,
+        "perimeter_px": 31.31370849898476
+      },
+      {
+        "label": 271,
+        "area_px2": 113,
+        "centroid_x_px": 139.38938053097345,
+        "centroid_y_px": 469.08849557522126,
+        "eccentricity": 0.8884842716563064,
+        "perimeter_px": 41.21320343559643
+      },
+      {
+        "label": 272,
+        "area_px2": 138,
+        "centroid_x_px": 463.768115942029,
+        "centroid_y_px": 468.1666666666667,
+        "eccentricity": 0.3324373461825929,
+        "perimeter_px": 40.384776310850235
+      },
+      {
+        "label": 273,
+        "area_px2": 222,
+        "centroid_x_px": 417.39639639639637,
+        "centroid_y_px": 474.72972972972974,
+        "eccentricity": 0.8003136427405559,
+        "perimeter_px": 56.52691193458118
+      },
+      {
+        "label": 274,
+        "area_px2": 79,
+        "centroid_x_px": 360.4177215189873,
+        "centroid_y_px": 475.8987341772152,
+        "eccentricity": 0.3115846186313492,
+        "perimeter_px": 30.970562748477143
+      },
+      {
+        "label": 275,
+        "area_px2": 79,
+        "centroid_x_px": 74.88607594936708,
+        "centroid_y_px": 478.9620253164557,
+        "eccentricity": 0.3561683793389309,
+        "perimeter_px": 31.556349186104043
+      },
+      {
+        "label": 276,
+        "area_px2": 146,
+        "centroid_x_px": 439.2808219178082,
+        "centroid_y_px": 478.1095890410959,
+        "eccentricity": 0.789182700833382,
+        "perimeter_px": 43.798989873223334
+      },
+      {
+        "label": 277,
+        "area_px2": 65,
+        "centroid_x_px": 10.307692307692308,
+        "centroid_y_px": 479.7076923076923,
+        "eccentricity": 0.6059561764178477,
+        "perimeter_px": 27.31370849898476
+      },
+      {
+        "label": 278,
+        "area_px2": 76,
+        "centroid_x_px": 244.05263157894737,
+        "centroid_y_px": 482.6578947368421,
+        "eccentricity": 0.837413412747246,
+        "perimeter_px": 31.899494936611664
+      },
+      {
+        "label": 279,
+        "area_px2": 194,
+        "centroid_x_px": 298.35051546391753,
+        "centroid_y_px": 482.180412371134,
+        "eccentricity": 0.4563276548603095,
+        "perimeter_px": 49.798989873223334
+      },
+      {
+        "label": 280,
+        "area_px2": 123,
+        "centroid_x_px": 321.9756097560976,
+        "centroid_y_px": 486.130081300813,
+        "eccentricity": 0.8608264377629792,
+        "perimeter_px": 44.62741699796952
+      },
+      {
+        "label": 281,
+        "area_px2": 81,
+        "centroid_x_px": 395.0617283950617,
+        "centroid_y_px": 482.9382716049383,
+        "eccentricity": 0.5384754095530808,
+        "perimeter_px": 30.72792206135785
+      },
+      {
+        "label": 282,
+        "area_px2": 139,
+        "centroid_x_px": 499.021582733813,
+        "centroid_y_px": 485.40287769784175,
+        "eccentricity": 0.7356406029805193,
+        "perimeter_px": 41.798989873223334
+      },
+      {
+        "label": 283,
+        "area_px2": 182,
+        "centroid_x_px": 115.04945054945055,
+        "centroid_y_px": 486.33516483516485,
+        "eccentricity": 0.6559433468446183,
+        "perimeter_px": 50.04163056034261
+      },
+      {
+        "label": 284,
+        "area_px2": 154,
+        "centroid_x_px": 271.3181818181818,
+        "centroid_y_px": 486.512987012987,
+        "eccentricity": 0.7712202329752265,
+        "perimeter_px": 44.970562748477136
+      },
+      {
+        "label": 285,
+        "area_px2": 91,
+        "centroid_x_px": 350.53846153846155,
+        "centroid_y_px": 487.2307692307692,
+        "eccentricity": 0.6050314134127199,
+        "perimeter_px": 32.97056274847714
+      },
+      {
+        "label": 286,
+        "area_px2": 131,
+        "centroid_x_px": 465.587786259542,
+        "centroid_y_px": 488.74045801526717,
+        "eccentricity": 0.6492626183166208,
+        "perimeter_px": 39.798989873223334
+      },
+      {
+        "label": 287,
+        "area_px2": 82,
+        "centroid_x_px": 383.2439024390244,
+        "centroid_y_px": 490.5,
+        "eccentricity": 0.10012153640069343,
+        "perimeter_px": 30.14213562373095
+      },
+      {
+        "label": 288,
+        "area_px2": 80,
+        "centroid_x_px": 64.9375,
+        "centroid_y_px": 492.025,
+        "eccentricity": 0.6445120678311245,
+        "perimeter_px": 30.727922061357855
+      },
+      {
+        "label": 289,
+        "area_px2": 109,
+        "centroid_x_px": 506.4954128440367,
+        "centroid_y_px": 492.77064220183485,
+        "eccentricity": 0.44622485046726584,
+        "perimeter_px": 36.72792206135786
+      },
+      {
+        "label": 290,
+        "area_px2": 156,
+        "centroid_x_px": 295.0705128205128,
+        "centroid_y_px": 494.6923076923077,
+        "eccentricity": 0.6313972010122492,
+        "perimeter_px": 46.384776310850235
+      },
+      {
+        "label": 291,
+        "area_px2": 73,
+        "centroid_x_px": 134.08219178082192,
+        "centroid_y_px": 494.54794520547944,
+        "eccentricity": 0.6445870642102708,
+        "perimeter_px": 29.31370849898476
+      },
+      {
+        "label": 292,
+        "area_px2": 114,
+        "centroid_x_px": 337.56140350877195,
+        "centroid_y_px": 496.3333333333333,
+        "eccentricity": 0.5648192806717386,
+        "perimeter_px": 37.798989873223334
+      },
+      {
+        "label": 293,
+        "area_px2": 127,
+        "centroid_x_px": 38.28346456692913,
+        "centroid_y_px": 499.8582677165354,
+        "eccentricity": 0.830996358274701,
+        "perimeter_px": 42.62741699796952
+      },
+      {
+        "label": 294,
+        "area_px2": 96,
+        "centroid_x_px": 371.8229166666667,
+        "centroid_y_px": 498.21875,
+        "eccentricity": 0.7583635076004598,
+        "perimeter_px": 34.72792206135786
+      },
+      {
+        "label": 295,
+        "area_px2": 104,
+        "centroid_x_px": 250.1346153846154,
+        "centroid_y_px": 506.52884615384613,
+        "eccentricity": 0.5159292929347628,
+        "perimeter_px": 35.89949493661167
+      },
+      {
+        "label": 296,
+        "area_px2": 60,
+        "centroid_x_px": 29.116666666666667,
+        "centroid_y_px": 507.5833333333333,
+        "eccentricity": 0.37891530215943026,
+        "perimeter_px": 25.899494936611667
+      },
+      {
+        "label": 297,
+        "area_px2": 59,
+        "centroid_x_px": 89.47457627118644,
+        "centroid_y_px": 507.7457627118644,
+        "eccentricity": 0.6774160635893991,
+        "perimeter_px": 27.656854249492383
+      },
+      {
+        "label": 298,
+        "area_px2": 99,
+        "centroid_x_px": 486.4040404040404,
+        "centroid_y_px": 507.1010101010101,
+        "eccentricity": 0.6050266392603266,
+        "perimeter_px": 35.31370849898476
+      },
+      {
+        "label": 299,
+        "area_px2": 53,
+        "centroid_x_px": 18.79245283018868,
+        "centroid_y_px": 509.1320754716981,
+        "eccentricity": 0.8770082145880294,
+        "perimeter_px": 27.899494936611667
+      },
+      {
+        "label": 300,
+        "area_px2": 57,
+        "centroid_x_px": 50.8421052631579,
+        "centroid_y_px": 509.6140350877193,
+        "eccentricity": 0.9649696420106901,
+        "perimeter_px": 34.27817459305202
+      },
+      {
+        "label": 301,
+        "area_px2": 49,
+        "centroid_x_px": 101.51020408163265,
+        "centroid_y_px": 509.0204081632653,
+        "eccentricity": 0.8221383792993465,
+        "perimeter_px": 26.27817459305202
+      },
+      {
+        "label": 302,
+        "area_px2": 41,
+        "centroid_x_px": 228.4390243902439,
+        "centroid_y_px": 509.2926829268293,
+        "eccentricity": 0.8452750242657826,
+        "perimeter_px": 23.656854249492383
+      },
+      {
+        "label": 303,
+        "area_px2": 69,
+        "centroid_x_px": 390.5507246376812,
+        "centroid_y_px": 508.1304347826087,
+        "eccentricity": 0.694173858639133,
+        "perimeter_px": 30.485281374238568
+      },
+      {
+        "label": 304,
+        "area_px2": 48,
+        "centroid_x_px": 405.5416666666667,
+        "centroid_y_px": 509.2291666666667,
+        "eccentricity": 0.8924069397575587,
+        "perimeter_px": 27.899494936611667
+      },
+      {
+        "label": 305,
+        "area_px2": 47,
+        "centroid_x_px": 448.1276595744681,
+        "centroid_y_px": 509.1489361702128,
+        "eccentricity": 0.8355299999468837,
+        "perimeter_px": 25.899494936611664
+      }
+    ],
+    "evaluation": null,
+    "area_unit": "px2",
+    "roi": null,
+    "coordinate_frame": "image pixel coordinates",
+    "parameters": {
+      "sigma": 1.0,
+      "min_area": 30,
+      "min_distance": 7,
+      "invert": false,
+      "watershed": true,
+      "threshold": null,
+      "roi": null
+    },
+    "interpretation": "candidate nuclei/foreground regions, not pathogen detection; no ground truth accuracy"
+  },
+  "artifacts": {
+    "labels.png": "7eea2b96-6db4-4e3a-819b-dec9bd071706",
+    "overlay.png": "9e1186bd-fae9-4b74-b64d-688993bf488a",
+    "objects.csv": "a9583b28-0b85-48df-b4df-a8655049b670",
+    "result.json": "240555fe-a70d-4c0e-b056-bf7187f88e8d"
+  }
+}

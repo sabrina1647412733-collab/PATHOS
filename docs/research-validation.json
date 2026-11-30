@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "forecast",
+    "id": "cd8a9012-1582-486f-9974-5c9a6248e4af",
+    "status": "reopened after API process restart",
+    "metrics": {
+      "ridge": {
+        "mae": 171619.87400322105,
+        "rmse": 182987.87304086404
+      },
+      "baseline": {
+        "mae": 141937.5,
+        "rmse": 170373.53650498157
+      }
+    }
+  },
+  {
+    "kind": "simulation",
+    "id": "e2ea45c9-fde7-4694-bfbc-a09bebb62bc2",
+    "status": "reopened after API process restart",
+    "metrics": {
+      "peak_infected": 12787.931380358335,
+      "peak_day": 91
+    }
+  }
+]

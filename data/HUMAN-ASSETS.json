@@ -1,0 +1,49 @@
+{
+  "model_source": "HuBMAP CCF 3D Reference Object Library v1.2",
+  "license": "CC BY 4.0",
+  "credit": "Kristen Browne / HuBMAP CCF / NIAID",
+  "source_page": "https://hubmapconsortium.github.io/ccf/pages/ccf-3d-reference-library.html",
+  "assets": [
+    {
+      "file": "body.glb",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v1.2/models/VH_M_Skin.glb",
+      "bytes": 5931700,
+      "sha256": "8cab299d04323e6364938a271647df5671138a2177f412e741a0d6bd4536ee1c",
+      "nodes": 1,
+      "meshes": 1,
+      "scene_nodes": [
+        0
+      ],
+      "transport": {
+        "encoding": "gzip",
+        "bytes": 2688483,
+        "sha256": "20ceedcd32a46bc776406df1feac9501c13e76e629beda3716bce3cdefca1549",
+        "decoded_bytes_unchanged": true
+      }
+    },
+    {
+      "file": "lungs.glb",
+      "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v1.2/models/VH_M_Lung.glb",
+      "bytes": 6355840,
+      "sha256": "e64351b72b0bc5289a4dc32ba2b402b9c974f9ec0b1972bf06b436864f917913",
+      "nodes": 87,
+      "meshes": 67,
+      "scene_nodes": [
+        0
+      ],
+      "transport": {
+        "encoding": "gzip",
+        "bytes": 4912952,
+        "sha256": "f76198d19587a7876383c0078dcc73143b6f8ed681daa04dc31fcf5c153a0698",
+        "decoded_bytes_unchanged": true
+      }
+    }
+  ],
+  "tissue": {
+    "file": "alveolus.svg",
+    "url": "https://raw.githubusercontent.com/hubmapconsortium/ccf-releases/main/v2.0/2d-ftu/2d-ftu-lung-pulmonary-alveolus.svg",
+    "license": "CC BY 4.0",
+    "source_page": "https://hubmapconsortium.github.io/ccf/pages/ccf-2d-reference-library.html",
+    "sha256": "ff040ac045f57c715fec76187384b459e419d8e849a00686e823738b8c616cdf"
+  }
+}

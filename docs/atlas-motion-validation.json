@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-06",
+  "scope": "continuous red-point visual playback; not epidemiological interpolation",
+  "backend_tests_passed": 38,
+  "frontend_tests_passed": 11,
+  "http_positive": 28,
+  "http_negative": 5,
+  "build": "passed; existing large-bundle warnings retained",
+  "production_pause": {
+    "before": {
+      "day": "2023-02-26",
+      "tick": 11262.0
+    },
+    "after": {
+      "day": "2023-02-26",
+      "tick": 11262.0
+    }
+  },
+  "province_pause": {
+    "before": {
+      "day": "2023-01-15",
+      "tick": 21251.6
+    },
+    "after": {
+      "day": "2023-01-15",
+      "tick": 21251.6
+    }
+  },
+  "browser_checks": [
+    "1x/2x/4x",
+    "pause/resume",
+    "mouse drag/keyboard seek",
+    "global weekly/province daily",
+    "2D/3D",
+    "Gansu2023-01-23 cumulative1742 displayed",
+    "no console map errors",
+    "2026-10-11 to2026-10-18 auto-stop; no overrun/restart"
+  ],
+  "screenshot": "docs/ui-review/19-continuous-playback-paused.png",
+  "limits": [
+    "No constant FPS or wall-clock speed guarantee on background/throttled or slow devices",
+    "Mid-transition brightness is visual only",
+    "Existing national/provincial data coverage is unchanged"
+  ],
+  "edge_regression": "final-period pause does not restart; next period aligns to genuine report cadence"
+}

@@ -1,0 +1,62 @@
+{
+  "COVID-19": {
+    "src": "/pathogens/23354.jpg",
+    "caption": "SARS-CoV-2 透射电镜，蓝色为后期着色",
+    "credit": "CDC / Hannah A. Bullock; Azaibi Tamin",
+    "license": "Public domain; CDC attribution required",
+    "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=23354",
+    "image_url": "https://wwwn.cdc.gov/phil/PHIL_Images/23354/23354_lores.jpg",
+    "sha256": "6dec0122abe9cea85ee7571213e6d43cfbf47b65adab8d5a8d96e06907067bd9",
+    "width": 700,
+    "height": 466,
+    "kind": "electron_micrograph"
+  },
+  "流感": {
+    "src": "/pathogens/10073.jpg",
+    "caption": "流感病毒负染透射电镜，经过数字着色",
+    "credit": "CDC / Erskine L. Palmer; M. L. Martin; Frederick Murphy",
+    "license": "Public domain; CDC attribution required",
+    "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10073",
+    "image_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10073/10073_lores.jpg",
+    "sha256": "f83c2507ef0e88116891b2215a8b03b256963dcdfb40992be02a6be62e2925c3",
+    "width": 700,
+    "height": 598,
+    "kind": "electron_micrograph"
+  },
+  "登革热": {
+    "src": "/pathogens/12493.jpg",
+    "caption": "组织样本中的登革病毒颗粒，透射电镜",
+    "credit": "CDC / Frederick Murphy",
+    "license": "Public domain; CDC attribution required",
+    "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=12493",
+    "image_url": "https://wwwn.cdc.gov/phil/PHIL_Images/12493/12493_lores.jpg",
+    "sha256": "dffd5d0fefac5e70d3eabbd6d4d201315c5595ca6f1c9ed92ef32ea69d1a879e",
+    "width": 700,
+    "height": 686,
+    "kind": "electron_micrograph"
+  },
+  "埃博拉病毒病": {
+    "src": "/pathogens/23186.jpg",
+    "caption": "埃博拉病毒颗粒电镜，经过数字着色",
+    "credit": "CDC / Frederick Murphy",
+    "license": "Public domain; CDC attribution required",
+    "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=23186",
+    "image_url": "https://wwwn.cdc.gov/phil/PHIL_Images/23186/23186_lores.jpg",
+    "sha256": "f8625236f50045179d22d4d4d2285238441c6ac6ec720ee6ee392fddf41c74ee",
+    "width": 700,
+    "height": 509,
+    "kind": "electron_micrograph"
+  },
+  "麻疹": {
+    "src": "/pathogens/10707.jpg",
+    "caption": "麻疹病毒颗粒薄切片透射电镜，经过数字着色",
+    "credit": "CDC / Cynthia S. Goldsmith; William Bellini",
+    "license": "Public domain; CDC attribution required",
+    "source_url": "https://wwwn.cdc.gov/phil/Details.aspx?pid=10707",
+    "image_url": "https://wwwn.cdc.gov/phil/PHIL_Images/10707/10707_lores.jpg",
+    "sha256": "783b9c6c6ffbc6039453f948d9ea9dc6711cb3cd84b5a9b5acebfb1ddb443b1e",
+    "width": 700,
+    "height": 704,
+    "kind": "electron_micrograph"
+  }
+}

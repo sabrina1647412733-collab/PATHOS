@@ -1,0 +1,2 @@
+# Architecture
+React/TypeScript/Vite + Router + Zustand; one MapLibre instance, globe/mercator projection retain camera and research context. Esri imagery is remote and attributed; Natural Earth country polygons are local public-domain geography, not disease observations. FastAPI/Pydantic API; PostgreSQL reserved for Phase 2 persistence. No medical datasets integrated yet. SQLAlchemy dependency prepared, schema/migrations deferred until data contract exists. Nginx provides same-origin API proxy and SPA fallback.
