@@ -6,8 +6,10 @@
 
 ![在线演示](https://img.shields.io/badge/在线演示-可访问-brightgreen?style=flat-square)
 ![真实数据](https://img.shields.io/badge/真实数据-41万条观测-blue?style=flat-square) ![病种](https://img.shields.io/badge/病种-5种-purple?style=flat-square) ![3D观测](https://img.shields.io/badge/3D全球观测-MapLibre-teal?style=flat-square)
+<br>
 ![真实数据](https://img.shields.io/badge/真实数据-41万条观测-blue?style=flat-square)
 ![病种](https://img.shields.io/badge/病种-5种-purple?style=flat-square)
+<br>
 
 > 5 种传染病、41 万条真实观测、3D 全球观测与 1347 黑死病推演。
 
