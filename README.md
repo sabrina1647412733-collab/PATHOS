@@ -4,12 +4,34 @@
 
 **医学 AI 传染病监测 · 多模型回测 · 显微仿真工作台**
 
-![Demo](https://img.shields.io/badge/在线演示-可访问-brightgreen)
-![Data](https://img.shields.io/badge/真实数据-41万条观测-blue)
+![在线演示](https://img.shields.io/badge/在线演示-可访问-brightgreen?style=flat-square)
+![真实数据](https://img.shields.io/badge/真实数据-41万条观测-blue?style=flat-square)
+![病种](https://img.shields.io/badge/病种-5种-purple?style=flat-square)
 
-5 种传染病、41 万条真实观测、3D 全球观测与 1347 黑死病推演。
+> 5 种传染病、41 万条真实观测、3D 全球观测与 1347 黑死病推演。
+
+[🌐 在线演示](http://47.114.60.34:5180)
 
 </div>
+
+---
+
+## ✨ 特色
+
+- 🌍 **多病种 3D 全球观测**：COVID-19、流感、猴痘、登革热、麻疹，MapLibre GL + PostGIS，2D/3D 球面投影切换
+- 📈 **多模型回测**：4 种方法无泄漏对比，Bootstrap 95% 置信区间
+- 🦠 **SEIR 动力学模拟**：双情景参数对比，含 1347 欧洲黑死病历史推演
+- 🔬 **显微实验室**：3 种分割算法消融对比，真值评估与 SHA-256 证据包
+- ⚖️ **科学边界清晰**：真实统计与教学模型严格区分，不冒充临床诊断
+
+## 🛠 技术栈
+
+| 层 | 技术 |
+|---|---|
+| 前端 | MapLibre GL / React |
+| 后端 | Python / FastAPI |
+| 数据库 | PostgreSQL + PostGIS |
+| 算法 | Ridge / GBDT / SEIR (scipy) |
 
 ---
 
